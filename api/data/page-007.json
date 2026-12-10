@@ -1,0 +1,377 @@
+[
+  {
+    "id": "mz",
+    "name": {
+      "en": "Mozambique",
+      "fa": "موزامبیک",
+      "ps": "موزمبيق"
+    },
+    "iso2": "MZ",
+    "iso3": "MOZ",
+    "numeric": "508",
+    "callingCode": "+258",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "flag": "🇲🇿"
+  },
+  {
+    "id": "mm",
+    "name": {
+      "en": "Myanmar (Burma)",
+      "fa": "میانمار (برمه)",
+      "ps": "ميانمار (برما)"
+    },
+    "iso2": "MM",
+    "iso3": "MMR",
+    "numeric": "104",
+    "callingCode": "+95",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "flag": "🇲🇲"
+  },
+  {
+    "id": "na",
+    "name": {
+      "en": "Namibia",
+      "fa": "نامیبیا",
+      "ps": "نیمبیا"
+    },
+    "iso2": "NA",
+    "iso3": "NAM",
+    "numeric": "516",
+    "callingCode": "+264",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "flag": "🇳🇦"
+  },
+  {
+    "id": "nr",
+    "name": {
+      "en": "Nauru",
+      "fa": "نائورو",
+      "ps": "نایرو"
+    },
+    "iso2": "NR",
+    "iso3": "NRU",
+    "numeric": "520",
+    "callingCode": "+674",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "flag": "🇳🇷"
+  },
+  {
+    "id": "np",
+    "name": {
+      "en": "Nepal",
+      "fa": "نپال",
+      "ps": "نیپال"
+    },
+    "iso2": "NP",
+    "iso3": "NPL",
+    "numeric": "524",
+    "callingCode": "+977",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "flag": "🇳🇵"
+  },
+  {
+    "id": "nl",
+    "name": {
+      "en": "Netherlands",
+      "fa": "هلند",
+      "ps": "هالېنډ"
+    },
+    "iso2": "NL",
+    "iso3": "NLD",
+    "numeric": "528",
+    "callingCode": "+31",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "flag": "🇳🇱"
+  },
+  {
+    "id": "nc",
+    "name": {
+      "en": "New Caledonia",
+      "fa": "کالدونیای جدید",
+      "ps": "نوی کالیډونیا"
+    },
+    "iso2": "NC",
+    "iso3": "NCL",
+    "numeric": "540",
+    "callingCode": "+687",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "flag": "🇳🇨"
+  },
+  {
+    "id": "nz",
+    "name": {
+      "en": "New Zealand",
+      "fa": "نیوزیلند",
+      "ps": "نیوزیلنډ"
+    },
+    "iso2": "NZ",
+    "iso3": "NZL",
+    "numeric": "554",
+    "callingCode": "+64",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "flag": "🇳🇿"
+  },
+  {
+    "id": "ni",
+    "name": {
+      "en": "Nicaragua",
+      "fa": "نیکاراگوئه",
+      "ps": "نکاراګوا"
+    },
+    "iso2": "NI",
+    "iso3": "NIC",
+    "numeric": "558",
+    "callingCode": "+505",
+    "region": "Americas",
+    "subregion": "Central America",
+    "flag": "🇳🇮"
+  },
+  {
+    "id": "ne",
+    "name": {
+      "en": "Niger",
+      "fa": "نیجر",
+      "ps": "نايجير"
+    },
+    "iso2": "NE",
+    "iso3": "NER",
+    "numeric": "562",
+    "callingCode": "+227",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "flag": "🇳🇪"
+  },
+  {
+    "id": "ng",
+    "name": {
+      "en": "Nigeria",
+      "fa": "نیجریه",
+      "ps": "نایجیریا"
+    },
+    "iso2": "NG",
+    "iso3": "NGA",
+    "numeric": "566",
+    "callingCode": "+234",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "flag": "🇳🇬"
+  },
+  {
+    "id": "nu",
+    "name": {
+      "en": "Niue",
+      "fa": "نیوئه",
+      "ps": "نیوو"
+    },
+    "iso2": "NU",
+    "iso3": "NIU",
+    "numeric": "570",
+    "callingCode": "+683",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "flag": "🇳🇺"
+  },
+  {
+    "id": "nf",
+    "name": {
+      "en": "Norfolk Island",
+      "fa": "جزیرهٔ نورفولک",
+      "ps": "نارفولک ټاپوګان"
+    },
+    "iso2": "NF",
+    "iso3": "NFK",
+    "numeric": "574",
+    "callingCode": "+672",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "flag": "🇳🇫"
+  },
+  {
+    "id": "mk",
+    "name": {
+      "en": "North Macedonia",
+      "fa": "مقدونیهٔ شمالی",
+      "ps": "شمالي مقدونيه"
+    },
+    "iso2": "MK",
+    "iso3": "MKD",
+    "numeric": "807",
+    "callingCode": "+389",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "flag": "🇲🇰"
+  },
+  {
+    "id": "mp",
+    "name": {
+      "en": "Northern Mariana Islands",
+      "fa": "جزایر ماریانای شمالی",
+      "ps": "شمالي ماريانا ټاپوګان"
+    },
+    "iso2": "MP",
+    "iso3": "MNP",
+    "numeric": "580",
+    "callingCode": "+1670",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "flag": "🇲🇵"
+  },
+  {
+    "id": "no",
+    "name": {
+      "en": "Norway",
+      "fa": "نروژ",
+      "ps": "ناروۍ"
+    },
+    "iso2": "NO",
+    "iso3": "NOR",
+    "numeric": "578",
+    "callingCode": "+47",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "flag": "🇳🇴"
+  },
+  {
+    "id": "om",
+    "name": {
+      "en": "Oman",
+      "fa": "عمان",
+      "ps": "عمان"
+    },
+    "iso2": "OM",
+    "iso3": "OMN",
+    "numeric": "512",
+    "callingCode": "+968",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "flag": "🇴🇲"
+  },
+  {
+    "id": "pk",
+    "name": {
+      "en": "Pakistan",
+      "fa": "پاکستان",
+      "ps": "پاکستان"
+    },
+    "iso2": "PK",
+    "iso3": "PAK",
+    "numeric": "586",
+    "callingCode": "+92",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "flag": "🇵🇰"
+  },
+  {
+    "id": "pw",
+    "name": {
+      "en": "Palau",
+      "fa": "پالائو",
+      "ps": "پلاؤ"
+    },
+    "iso2": "PW",
+    "iso3": "PLW",
+    "numeric": "585",
+    "callingCode": "+680",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "flag": "🇵🇼"
+  },
+  {
+    "id": "ps",
+    "name": {
+      "en": "Palestinian Territories",
+      "fa": "سرزمین‌های فلسطینی",
+      "ps": "فلسطیني سيمې"
+    },
+    "iso2": "PS",
+    "iso3": "PSE",
+    "numeric": "275",
+    "callingCode": "+970",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "flag": "🇵🇸"
+  },
+  {
+    "id": "pa",
+    "name": {
+      "en": "Panama",
+      "fa": "پاناما",
+      "ps": "پاناما"
+    },
+    "iso2": "PA",
+    "iso3": "PAN",
+    "numeric": "591",
+    "callingCode": "+507",
+    "region": "Americas",
+    "subregion": "Central America",
+    "flag": "🇵🇦"
+  },
+  {
+    "id": "pg",
+    "name": {
+      "en": "Papua New Guinea",
+      "fa": "پاپوا گینهٔ نو",
+      "ps": "پاپوا نيو ګيني"
+    },
+    "iso2": "PG",
+    "iso3": "PNG",
+    "numeric": "598",
+    "callingCode": "+675",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "flag": "🇵🇬"
+  },
+  {
+    "id": "py",
+    "name": {
+      "en": "Paraguay",
+      "fa": "پاراگوئه",
+      "ps": "پاراګوی"
+    },
+    "iso2": "PY",
+    "iso3": "PRY",
+    "numeric": "600",
+    "callingCode": "+595",
+    "region": "Americas",
+    "subregion": "South America",
+    "flag": "🇵🇾"
+  },
+  {
+    "id": "pe",
+    "name": {
+      "en": "Peru",
+      "fa": "پرو",
+      "ps": "پیرو"
+    },
+    "iso2": "PE",
+    "iso3": "PER",
+    "numeric": "604",
+    "callingCode": "+51",
+    "region": "Americas",
+    "subregion": "South America",
+    "flag": "🇵🇪"
+  },
+  {
+    "id": "ph",
+    "name": {
+      "en": "Philippines",
+      "fa": "فیلیپین",
+      "ps": "فلپين"
+    },
+    "iso2": "PH",
+    "iso3": "PHL",
+    "numeric": "608",
+    "callingCode": "+63",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "flag": "🇵🇭"
+  }
+]

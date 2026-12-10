@@ -1,0 +1,377 @@
+[
+  {
+    "id": "sx",
+    "name": {
+      "en": "Sint Maarten",
+      "fa": "سنت مارتن",
+      "ps": "سینټ مارټین"
+    },
+    "iso2": "SX",
+    "iso3": "SXM",
+    "numeric": "534",
+    "callingCode": "+1721",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇸🇽"
+  },
+  {
+    "id": "sk",
+    "name": {
+      "en": "Slovakia",
+      "fa": "اسلواکی",
+      "ps": "سلواکیا"
+    },
+    "iso2": "SK",
+    "iso3": "SVK",
+    "numeric": "703",
+    "callingCode": "+421",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "flag": "🇸🇰"
+  },
+  {
+    "id": "si",
+    "name": {
+      "en": "Slovenia",
+      "fa": "اسلوونی",
+      "ps": "سلوانیا"
+    },
+    "iso2": "SI",
+    "iso3": "SVN",
+    "numeric": "705",
+    "callingCode": "+386",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "flag": "🇸🇮"
+  },
+  {
+    "id": "sb",
+    "name": {
+      "en": "Solomon Islands",
+      "fa": "جزایر سلیمان",
+      "ps": "سليمان ټاپوګان"
+    },
+    "iso2": "SB",
+    "iso3": "SLB",
+    "numeric": "090",
+    "callingCode": "+677",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "flag": "🇸🇧"
+  },
+  {
+    "id": "so",
+    "name": {
+      "en": "Somalia",
+      "fa": "سومالی",
+      "ps": "سومالیا"
+    },
+    "iso2": "SO",
+    "iso3": "SOM",
+    "numeric": "706",
+    "callingCode": "+252",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "flag": "🇸🇴"
+  },
+  {
+    "id": "za",
+    "name": {
+      "en": "South Africa",
+      "fa": "افریقای جنوبی",
+      "ps": "سویلي افریقا"
+    },
+    "iso2": "ZA",
+    "iso3": "ZAF",
+    "numeric": "710",
+    "callingCode": "+27",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "flag": "🇿🇦"
+  },
+  {
+    "id": "gs",
+    "name": {
+      "en": "South Georgia & South Sandwich Islands",
+      "fa": "جورجیای جنوبی و جزایر ساندویچ جنوبی",
+      "ps": "سويلي جارجيا او سويلي سېنډوچ ټاپوګان"
+    },
+    "iso2": "GS",
+    "iso3": "SGS",
+    "numeric": "239",
+    "callingCode": "+500",
+    "region": "Americas",
+    "subregion": "South America",
+    "flag": "🇬🇸"
+  },
+  {
+    "id": "ss",
+    "name": {
+      "en": "South Sudan",
+      "fa": "سودان جنوبی",
+      "ps": "سويلي سوډان"
+    },
+    "iso2": "SS",
+    "iso3": "SSD",
+    "numeric": "728",
+    "callingCode": "+211",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "flag": "🇸🇸"
+  },
+  {
+    "id": "es",
+    "name": {
+      "en": "Spain",
+      "fa": "اسپانیا",
+      "ps": "هسپانیه"
+    },
+    "iso2": "ES",
+    "iso3": "ESP",
+    "numeric": "724",
+    "callingCode": "+34",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "flag": "🇪🇸"
+  },
+  {
+    "id": "lk",
+    "name": {
+      "en": "Sri Lanka",
+      "fa": "سری‌لانکا",
+      "ps": "سريلنکا"
+    },
+    "iso2": "LK",
+    "iso3": "LKA",
+    "numeric": "144",
+    "callingCode": "+94",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "flag": "🇱🇰"
+  },
+  {
+    "id": "sd",
+    "name": {
+      "en": "Sudan",
+      "fa": "سودان",
+      "ps": "سوډان"
+    },
+    "iso2": "SD",
+    "iso3": "SDN",
+    "numeric": "729",
+    "callingCode": "+249",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "flag": "🇸🇩"
+  },
+  {
+    "id": "sr",
+    "name": {
+      "en": "Suriname",
+      "fa": "سورینام",
+      "ps": "سورینام"
+    },
+    "iso2": "SR",
+    "iso3": "SUR",
+    "numeric": "740",
+    "callingCode": "+597",
+    "region": "Americas",
+    "subregion": "South America",
+    "flag": "🇸🇷"
+  },
+  {
+    "id": "sj",
+    "name": {
+      "en": "Svalbard & Jan Mayen",
+      "fa": "سوالبارد و یان ماین",
+      "ps": "سوالبارد او جان ميين"
+    },
+    "iso2": "SJ",
+    "iso3": "SJM",
+    "numeric": "744",
+    "callingCode": "+4779",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "flag": "🇸🇯"
+  },
+  {
+    "id": "se",
+    "name": {
+      "en": "Sweden",
+      "fa": "سوئد",
+      "ps": "سویډن"
+    },
+    "iso2": "SE",
+    "iso3": "SWE",
+    "numeric": "752",
+    "callingCode": "+46",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "flag": "🇸🇪"
+  },
+  {
+    "id": "ch",
+    "name": {
+      "en": "Switzerland",
+      "fa": "سوئیس",
+      "ps": "سویس"
+    },
+    "iso2": "CH",
+    "iso3": "CHE",
+    "numeric": "756",
+    "callingCode": "+41",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "flag": "🇨🇭"
+  },
+  {
+    "id": "sy",
+    "name": {
+      "en": "Syria",
+      "fa": "سوریه",
+      "ps": "سوریه"
+    },
+    "iso2": "SY",
+    "iso3": "SYR",
+    "numeric": "760",
+    "callingCode": "+963",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "flag": "🇸🇾"
+  },
+  {
+    "id": "tw",
+    "name": {
+      "en": "Taiwan",
+      "fa": "تایوان",
+      "ps": "تائيوان"
+    },
+    "iso2": "TW",
+    "iso3": "TWN",
+    "numeric": "158",
+    "callingCode": "+886",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "flag": "🇹🇼"
+  },
+  {
+    "id": "tj",
+    "name": {
+      "en": "Tajikistan",
+      "fa": "تاجیکستان",
+      "ps": "تاجکستان"
+    },
+    "iso2": "TJ",
+    "iso3": "TJK",
+    "numeric": "762",
+    "callingCode": "+992",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "flag": "🇹🇯"
+  },
+  {
+    "id": "tz",
+    "name": {
+      "en": "Tanzania",
+      "fa": "تانزانیا",
+      "ps": "تنزانیا"
+    },
+    "iso2": "TZ",
+    "iso3": "TZA",
+    "numeric": "834",
+    "callingCode": "+255",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "flag": "🇹🇿"
+  },
+  {
+    "id": "th",
+    "name": {
+      "en": "Thailand",
+      "fa": "تایلند",
+      "ps": "تهايلنډ"
+    },
+    "iso2": "TH",
+    "iso3": "THA",
+    "numeric": "764",
+    "callingCode": "+66",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "flag": "🇹🇭"
+  },
+  {
+    "id": "tl",
+    "name": {
+      "en": "Timor-Leste",
+      "fa": "تیمور-لسته",
+      "ps": "تيمور-ليسټ"
+    },
+    "iso2": "TL",
+    "iso3": "TLS",
+    "numeric": "626",
+    "callingCode": "+670",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "flag": "🇹🇱"
+  },
+  {
+    "id": "tg",
+    "name": {
+      "en": "Togo",
+      "fa": "توگو",
+      "ps": "ټوګو"
+    },
+    "iso2": "TG",
+    "iso3": "TGO",
+    "numeric": "768",
+    "callingCode": "+228",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "flag": "🇹🇬"
+  },
+  {
+    "id": "tk",
+    "name": {
+      "en": "Tokelau",
+      "fa": "توکلائو",
+      "ps": "توکیلو"
+    },
+    "iso2": "TK",
+    "iso3": "TKL",
+    "numeric": "772",
+    "callingCode": "+690",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "flag": "🇹🇰"
+  },
+  {
+    "id": "to",
+    "name": {
+      "en": "Tonga",
+      "fa": "تونگا",
+      "ps": "تونګا"
+    },
+    "iso2": "TO",
+    "iso3": "TON",
+    "numeric": "776",
+    "callingCode": "+676",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "flag": "🇹🇴"
+  },
+  {
+    "id": "tt",
+    "name": {
+      "en": "Trinidad & Tobago",
+      "fa": "ترینیداد و توباگو",
+      "ps": "ټرينيډاډ او ټوباګو"
+    },
+    "iso2": "TT",
+    "iso3": "TTO",
+    "numeric": "780",
+    "callingCode": "+1868",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇹🇹"
+  }
+]

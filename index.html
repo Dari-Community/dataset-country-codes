@@ -1,480 +1,123 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f7f8f6" />
-    <meta
-      name="description"
-      content="API عمومی و رایگان کد کشورهای جهان با نام دری، انگلیسی و پشتو."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <title>Country Codes API — Dari Community</title>
-    <style>
-      :root {
-        color-scheme: light;
-        --bg: #f7f8f6;
-        --surface: #fff;
-        --ink: #202722;
-        --muted: #737b74;
-        --line: #e7ebe6;
-        --green: #285b45;
-        --green-soft: #edf4ef;
-        --code: #19231d;
-        --code-text: #e6eee8;
-        --radius: 14px;
-        --shadow: 0 8px 30px rgba(28, 43, 33, 0.045);
-      }
-      * {
-        box-sizing: border-box;
-      }
-      html {
-        scroll-behavior: smooth;
-      }
-      body {
-        margin: 0;
-        background: var(--bg);
-        color: var(--ink);
-        font-family: "Vazirmatn", sans-serif;
-        line-height: 1.8;
-        -webkit-font-smoothing: antialiased;
-      }
-      a {
-        color: inherit;
-        text-decoration: none;
-      }
-      a:focus-visible,
-      button:focus-visible {
-        outline: 3px solid #9bbca7;
-        outline-offset: 3px;
-      }
-      .container {
-        width: min(100% - 40px, 900px);
-        margin-inline: auto;
-      }
-      .nav {
-        height: 68px;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        border-bottom: 1px solid var(--line);
-      }
-      .brand {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        font-weight: 700;
-        font-size: 14px;
-        direction: ltr;
-      }
-      .mark {
-        width: 30px;
-        height: 30px;
-        border-radius: 9px;
-        background: var(--green);
-        color: #fff;
-        display: grid;
-        place-items: center;
-        font: 700 13px Arial;
-      }
-      .nav-link {
-        font-size: 12px;
-        color: var(--muted);
-      }
-      .hero {
-        padding: 72px 0 52px;
-      }
-      .eyebrow {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        color: var(--green);
-        font:
-          700 11px Arial,
-          sans-serif;
-        letter-spacing: 1.5px;
-        direction: ltr;
-      }
-      .dot {
-        width: 6px;
-        height: 6px;
-        border-radius: 50%;
-        background: #5a9a70;
-      }
-      h1 {
-        font-size: clamp(30px, 5.6vw, 48px);
-        line-height: 1.35;
-        letter-spacing: -1.2px;
-        margin: 17px 0 12px;
-        font-weight: 800;
-      }
-      .intro {
-        max-width: 620px;
-        color: var(--muted);
-        font-size: 15px;
-        margin: 0;
-      }
-      .hero-meta {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        margin-top: 23px;
-        flex-wrap: wrap;
-      }
-      .version {
-        direction: ltr;
-        font:
-          12px Arial,
-          sans-serif;
-        padding: 5px 10px;
-        border: 1px solid var(--line);
-        border-radius: 6px;
-        background: #fff;
-      }
-      .meta-note {
-        font-size: 12px;
-        color: var(--muted);
-      }
-      main {
-        padding-bottom: 70px;
-      }
-      .section {
-        margin-top: 24px;
-      }
-      .section-head {
-        display: flex;
-        align-items: baseline;
-        justify-content: space-between;
-        gap: 12px;
-        margin-bottom: 11px;
-      }
-      h2 {
-        font-size: 16px;
-        margin: 0;
-        font-weight: 750;
-      }
-      .section-sub {
-        font-size: 11px;
-        color: var(--muted);
-      }
-      .card {
-        background: var(--surface);
-        border: 1px solid var(--line);
-        border-radius: var(--radius);
-        box-shadow: var(--shadow);
-        padding: 22px;
-      }
-      .endpoint {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        direction: ltr;
-        background: var(--code);
-        color: var(--code-text);
-        border-radius: 9px;
-        padding: 13px 14px;
-        min-width: 0;
-      }
-      .method {
-        font:
-          700 10px Arial,
-          sans-serif;
-        color: #a9d3b5;
-        letter-spacing: 0.5px;
-        flex: none;
-      }
-      .url {
-        font:
-          12px/1.6 Consolas,
-          monospace;
-        overflow-wrap: anywhere;
-        min-width: 0;
-        flex: 1;
-      }
-      .copy {
-        border: 1px solid #405147;
-        background: #29372f;
-        color: #fff;
-        border-radius: 6px;
-        padding: 7px 10px;
-        font:
-          11px Tahoma,
-          sans-serif;
-        cursor: pointer;
-        flex: none;
-      }
-      .copy:hover {
-        background: #35473c;
-      }
-      .links {
-        display: flex;
-        gap: 18px;
-        flex-wrap: wrap;
-        margin-top: 12px;
-        font-size: 12px;
-        color: var(--green);
-      }
-      .links a:hover {
-        text-decoration: underline;
-      }
-      .codebox {
-        background: var(--code);
-        color: var(--code-text);
-        border-radius: 9px;
-        padding: 16px;
-        overflow: auto;
-        direction: ltr;
-        text-align: left;
-        font:
-          12px/1.85 Consolas,
-          monospace;
-        white-space: pre;
-      }
-      .hint {
-        font-size: 12px;
-        color: var(--muted);
-        margin: 11px 0 0;
-      }
-      .fields {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 9px;
-      }
-      .field {
-        border: 1px solid var(--line);
-        border-radius: 9px;
-        padding: 12px;
-        background: #fff;
-        min-width: 0;
-      }
-      .field code {
-        display: block;
-        font:
-          12px Consolas,
-          monospace;
-        direction: ltr;
-        text-align: left;
-        color: var(--green);
-        margin-bottom: 4px;
-      }
-      .field span {
-        display: block;
-        color: var(--muted);
-        font-size: 11px;
-      }
-      .note {
-        border: 1px solid #e0e9e1;
-        background: var(--green-soft);
-        border-radius: 10px;
-        padding: 14px 16px;
-        font-size: 12px;
-        color: #43594a;
-      }
-      footer {
-        border-top: 1px solid var(--line);
-        padding: 20px 0 30px;
-        color: var(--muted);
-        font-size: 11px;
-      }
-      .footer-inner {
-        display: flex;
-        justify-content: space-between;
-        gap: 12px;
-        flex-wrap: wrap;
-      }
-      .footer-inner a {
-        color: var(--green);
-      }
-      @media (max-width: 640px) {
-        .container {
-          width: min(100% - 30px, 900px);
-        }
-        .nav {
-          height: 58px;
-        }
-        .hero {
-          padding: 48px 0 30px;
-        }
-        h1 {
-          font-size: 32px;
-          letter-spacing: -0.7px;
-        }
-        .intro {
-          font-size: 13px;
-        }
-        .card {
-          padding: 15px;
-        }
-        .endpoint {
-          align-items: flex-start;
-          flex-wrap: wrap;
-          gap: 8px;
-        }
-        .url {
-          flex-basis: calc(100% - 55px);
-          font-size: 11px;
-        }
-        .copy {
-          margin-right: auto;
-        }
-        .fields {
-          grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-        .section {
-          margin-top: 20px;
-        }
-        .section-sub {
-          display: none;
-        }
-      }
-      @media (max-width: 360px) {
-        .fields {
-          grid-template-columns: 1fr;
-        }
-        .nav-link {
-          font-size: 11px;
-        }
-      }
-    </style>
-  </head>
-  <body>
-    <div class="container">
-      <nav class="nav" aria-label="ناوبری اصلی">
-        <a class="brand" href="https://dari-community.github.io/">
-          <span>DARI COMMUNITY</span>
-          <span class="mark">DC</span>
-        </a>
-        <a
-          class="nav-link"
-          href="https://github.com/Dari-Community/country-codes-api"
-          >مشاهده در گیت‌هاب ↗</a
-        >
-      </nav>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="مجموعه‌داده‌های آزاد دری کامیونیتی">
+  <meta name="theme-color" content="#eef2f7">
+  <title>کد کشورهای جهان — Dari Community</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <nav class="topbar">
+      <a class="brand" href="https://github.com/Dari-Community" aria-label="Dari Community"><img class="brand-logo" src="./assets/logo.webp" alt="لوگوی دری کامیونیتی"><span>DARI COMMUNITY <small>OPEN DATA</small></span></a>
+      <a class="github-link" id="repoLink" href="https://github.com/Dari-Community">مشاهده مخزن <span>↗</span></a>
+    </nav>
 
-      <header class="hero">
-        <div class="eyebrow"><span class="dot"></span> PUBLIC API · V1</div>
-        <h1>کد کشورهای جهان</h1>
-        <p class="intro">
-          یک API عمومی و رایگان برای دریافت نام کشورها به دری، انگلیسی و پشتو،
-          همراه با کدهای استاندارد و شماره تماس بین‌المللی.
-        </p>
-        <div class="hero-meta">
-          <span class="version">v0.1.0</span>
-          <span class="meta-note"
-            >رایگان · بدون کلید API · قابل استفاده مستقیم</span
-          >
+    <header class="hero">
+      <div class="eyebrow"><span class="live-dot"></span> DATASET <span id="datasetId">—</span></div>
+      <h1 id="datasetTitle">در حال بارگذاری…</h1>
+      <p id="datasetDescription" class="intro"></p>
+      <div class="meta-row">
+        <span id="updatedAt">آخرین به‌روزرسانی: —</span>
+        <span id="recordCount">— رکورد</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel api-panel">
+        <div class="section-heading"><div><span class="kicker">01 / API ACCESS</span><h2>دسترسی مستقیم به داده‌ها</h2></div><span class="method">PUBLIC DATA API</span></div>
+        <div class="api-url"><code id="apiUrl">—</code><button class="button button-dark" data-copy="apiUrl">کاپی لینک</button></div>
+        <div class="inline-links">
+          <a id="jsonLink" href="./api/country-codes">دریافت مستقیم داده‌ها</a>
+          <a href="#documentation">راهنمای استفاده</a>
         </div>
-      </header>
+        <p class="muted small">این API کاملاً ایستا است؛ بدون کلید API، سرور اختصاصی یا محدودیت درخواست سمت بک‌اند.</p>
+      </section>
 
-      <main>
-        <section class="section">
-          <div class="section-head">
-            <h2>دریافت اطلاعات</h2>
-            <span class="section-sub">GET · JSON</span>
-          </div>
-          <div class="card">
-            <div class="endpoint">
-              <span class="method">GET</span>
-              <span class="url" id="api-url"
-                >https://dari-community.github.io/Country-Codes-API/api/v1/countries.json</span
-              >
-              <button class="copy" type="button" data-copy="api-url">
-                کاپی لینک
-              </button>
-            </div>
-            <div class="links">
-              <a href="./api/v1/countries.json">نمایش JSON</a>
-              <a href="./api/v1/countries.min.json">نسخه فشرده</a>
-            </div>
-          </div>
-        </section>
-
-        <section class="section">
-          <div class="section-head">
-            <h2>روش استفاده</h2>
-            <span class="section-sub">JAVASCRIPT FETCH</span>
-          </div>
-          <div class="card">
-            <pre
-              class="codebox"
-            ><code>const url = "https://dari-community.github.io/Country-Codes-API/api/v1/countries.json";
-
-const response = await fetch(url);
-const data = await response.json();
-
-console.log(data.countries);</code></pre>
-            <p class="hint">
-              آدرس بالا را مستقیماً در پروژه خود استفاده کنید؛ نیازی به دانلود
-              یا نصب چیزی نیست.
-            </p>
-          </div>
-        </section>
-
-        <section class="section">
-          <div class="section-head">
-            <h2>ساختار اطلاعات</h2>
-            <span class="section-sub">COUNTRY OBJECT</span>
-          </div>
-          <div class="fields">
-            <div class="field"><code>name.fa</code><span>نام به دری</span></div>
-            <div class="field">
-              <code>name.en</code><span>نام به انگلیسی</span>
-            </div>
-            <div class="field">
-              <code>name.ps</code><span>نوم په پښتو</span>
-            </div>
-            <div class="field">
-              <code>iso2 / iso3</code><span>کدهای ISO کشور</span>
-            </div>
-            <div class="field">
-              <code>numeric</code><span>کد عددی ISO</span>
-            </div>
-            <div class="field">
-              <code>callingCode</code><span>کد تماس بین‌المللی</span>
-            </div>
-            <div class="field">
-              <code>region</code><span>منطقه جغرافیایی</span>
-            </div>
-            <div class="field"><code>subregion</code><span>زیرمنطقه</span></div>
-            <div class="field"><code>flag</code><span>پرچم کشور</span></div>
-          </div>
-        </section>
-
-        <section class="section">
-          <div class="section-head"><h2>یادداشت</h2></div>
-          <div class="note">
-            این API یک دیتاست ایستا است و اطلاعات آن به‌صورت زنده به‌روزرسانی
-            نمی‌شود. کد تماس ممکن است میان چند کشور مشترک باشد؛ برای اعتبارسنجی
-            شماره تلفن از آن به‌تنهایی استفاده نکنید.
-          </div>
-        </section>
-      </main>
-
-      <footer>
-        <div class="footer-inner">
-          <span>ساخته‌شده برای جامعه دری‌زبان</span>
-          <a href="https://dari-community.github.io/">Dari Community</a>
+      <section class="panel">
+        <div class="section-heading"><div><span class="kicker">02 / EXPLORE & EXPORT</span><h2>کاوش و دریافت اطلاعات</h2></div><span class="muted small" id="shownCount">—</span></div>
+        <div class="toolbar">
+          <label class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="جستجو در اطلاعات…" autocomplete="off"></label>
+          <button class="button button-outline" id="fieldsToggle">تنظیم فیلدها</button>
+          <button class="button button-accent" id="downloadButton">دریافت اطلاعات ↓</button>
         </div>
-      </footer>
-    </div>
-    <script>
-      document.querySelectorAll("[data-copy]").forEach((button) => {
-        button.addEventListener("click", async () => {
-          const target = document.getElementById(button.dataset.copy);
-          try {
-            await navigator.clipboard.writeText(target.textContent.trim());
-            button.textContent = "کاپی شد";
-            setTimeout(() => (button.textContent = "کاپی لینک"), 1400);
-          } catch {
-            button.textContent = "کاپی نشد";
-          }
-        });
-      });
-    </script>
-  </body>
+        <div class="field-panel hidden" id="fieldPanel">
+          <div class="field-panel-head"><strong>فیلدهای خروجی</strong><span class="muted small">فیلدها را حذف یا نام نمایشی‌شان را تغییر دهید.</span></div>
+          <div id="fieldControls" class="field-controls"></div>
+          <div class="field-actions"><button class="button button-outline" id="resetFields">بازنشانی</button><button class="button button-dark" id="applyFields">اعمال تغییرات</button></div>
+        </div>
+        <div class="table-wrap">
+          <table><thead id="tableHead"></thead><tbody id="tableBody"></tbody></table>
+          <div id="emptyState" class="empty hidden">موردی مطابق جستجوی شما پیدا نشد.</div>
+        </div>
+        <div class="table-footer"><span id="tableSummary">—</span><span id="pageInfo">—</span></div>
+        <div class="pagination" id="pagination">
+          <button class="button button-outline" id="prevPage" disabled>صفحه قبلی</button>
+          <span id="pageNumber">۱</span>
+          <button class="button button-outline" id="nextPage" disabled>صفحه بعدی</button>
+        </div>
+        <div class="modal-overlay hidden" id="exportPanel" role="presentation">
+          <section class="export-modal" role="dialog" aria-modal="true" aria-labelledby="exportTitle">
+            <button class="modal-close" id="closeExport" type="button" aria-label="بستن">×</button>
+            <span class="modal-kicker">DATA EXPORT</span>
+            <h3 id="exportTitle">دریافت اطلاعات</h3>
+            <p>فرمت فایل را انتخاب کنید. تمام رکوردهای دیتاست با فیلدهای انتخاب‌شده دریافت می‌شوند.</p>
+            <label class="format-label" for="exportFormat">فرمت فایل</label>
+            <select id="exportFormat" aria-label="فرمت خروجی">
+              <option value="json">JSON</option>
+              <option value="csv">CSV</option>
+              <option value="tsv">TSV</option>
+            </select>
+            <div class="modal-actions">
+              <button class="button button-outline" id="cancelExport" type="button">انصراف</button>
+              <button class="button button-dark" id="confirmExport" type="button">ذخیره فایل</button>
+            </div>
+          </section>
+        </div>
+      </section>
+
+
+      <section class="panel" id="documentation">
+        <div class="section-heading"><div><span class="kicker">03 / DOCUMENTATION</span><h2>راهنمای برنامه‌نویسان</h2></div></div>
+        <div class="language-picker">
+          <span class="language-label">زبان برنامه‌نویسی</span>
+          <div class="custom-select" id="languageSelect">
+            <button class="select-trigger" id="languageTrigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+              <span class="language-current"><span class="language-icon" id="languageIcon">JS</span><span id="languageName">JavaScript</span></span>
+              <span class="select-chevron" aria-hidden="true">⌄</span>
+            </button>
+            <div class="select-menu hidden" id="languageMenu" role="listbox" aria-label="انتخاب زبان برنامه‌نویسی">
+              <button type="button" class="select-option active" role="option" aria-selected="true" data-lang="javascript"><span class="language-icon">JS</span> JavaScript <span class="option-check">✓</span></button>
+              <button type="button" class="select-option" role="option" aria-selected="false" data-lang="typescript"><span class="language-icon">TS</span> TypeScript <span class="option-check">✓</span></button>
+              <button type="button" class="select-option" role="option" aria-selected="false" data-lang="python"><span class="language-icon">Py</span> Python <span class="option-check">✓</span></button>
+              <button type="button" class="select-option" role="option" aria-selected="false" data-lang="php"><span class="language-icon">PHP</span> PHP <span class="option-check">✓</span></button>
+              <button type="button" class="select-option" role="option" aria-selected="false" data-lang="java"><span class="language-icon">Java</span> Java <span class="option-check">✓</span></button>
+              <button type="button" class="select-option" role="option" aria-selected="false" data-lang="csharp"><span class="language-icon">C#</span> C# <span class="option-check">✓</span></button>
+              <button type="button" class="select-option" role="option" aria-selected="false" data-lang="go"><span class="language-icon">Go</span> Go <span class="option-check">✓</span></button>
+              <button type="button" class="select-option" role="option" aria-selected="false" data-lang="ruby"><span class="language-icon">Rb</span> Ruby <span class="option-check">✓</span></button>
+              <button type="button" class="select-option" role="option" aria-selected="false" data-lang="curl"><span class="language-icon">$</span> cURL <span class="option-check">✓</span></button>
+            </div>
+          </div>
+        </div>
+        <pre class="code-block"><code id="codeExample"></code></pre>
+        <div class="code-footer"><span>نمونه درخواست به API عمومی</span><button class="button button-outline copy-code" id="copyCode">کاپی کد</button></div>
+      </section>
+
+      <section class="star-cta" aria-label="حمایت از پروژه">
+        <div class="star-symbol" aria-hidden="true">★</div>
+        <div class="star-copy"><strong>این قالب برات کاربردی بود؟</strong><span>با یک ستاره از توسعه ابزارهای آزاد دری کامیونیتی حمایت کن.</span></div>
+        <a class="button star-button" href="https://github.com/Dari-Community/dari-community-dataset-template-generic" target="_blank" rel="noopener">⭐ ستاره در گیت‌هاب</a>
+      </section>
+    </main>
+    <footer><span>© Dari Community · Open Data for Afghanistan</span><a id="sourceLink" href="https://github.com/Dari-Community">منبع و مشارکت</a></footer>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="./assets/config.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
 </html>

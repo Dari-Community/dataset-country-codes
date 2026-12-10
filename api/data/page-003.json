@@ -1,0 +1,377 @@
+[
+  {
+    "id": "cd",
+    "name": {
+      "en": "Congo - Kinshasa",
+      "fa": "کنگو - کینشاسا",
+      "ps": "کانګو - کینشاسا"
+    },
+    "iso2": "CD",
+    "iso3": "COD",
+    "numeric": "180",
+    "callingCode": "+243",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "flag": "🇨🇩"
+  },
+  {
+    "id": "ck",
+    "name": {
+      "en": "Cook Islands",
+      "fa": "جزایر کوک",
+      "ps": "کوک ټاپوګان"
+    },
+    "iso2": "CK",
+    "iso3": "COK",
+    "numeric": "184",
+    "callingCode": "+682",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "flag": "🇨🇰"
+  },
+  {
+    "id": "cr",
+    "name": {
+      "en": "Costa Rica",
+      "fa": "کاستاریکا",
+      "ps": "کوستاریکا"
+    },
+    "iso2": "CR",
+    "iso3": "CRI",
+    "numeric": "188",
+    "callingCode": "+506",
+    "region": "Americas",
+    "subregion": "Central America",
+    "flag": "🇨🇷"
+  },
+  {
+    "id": "hr",
+    "name": {
+      "en": "Croatia",
+      "fa": "کرواسی",
+      "ps": "کرواشيا"
+    },
+    "iso2": "HR",
+    "iso3": "HRV",
+    "numeric": "191",
+    "callingCode": "+385",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "flag": "🇭🇷"
+  },
+  {
+    "id": "cu",
+    "name": {
+      "en": "Cuba",
+      "fa": "کوبا",
+      "ps": "کیوبا"
+    },
+    "iso2": "CU",
+    "iso3": "CUB",
+    "numeric": "192",
+    "callingCode": "+53",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇨🇺"
+  },
+  {
+    "id": "cw",
+    "name": {
+      "en": "Curaçao",
+      "fa": "کوراسائو",
+      "ps": "کوراکاو"
+    },
+    "iso2": "CW",
+    "iso3": "CUW",
+    "numeric": "531",
+    "callingCode": "+599",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇨🇼"
+  },
+  {
+    "id": "cy",
+    "name": {
+      "en": "Cyprus",
+      "fa": "قبرس",
+      "ps": "قبرس"
+    },
+    "iso2": "CY",
+    "iso3": "CYP",
+    "numeric": "196",
+    "callingCode": "+357",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "flag": "🇨🇾"
+  },
+  {
+    "id": "cz",
+    "name": {
+      "en": "Czechia",
+      "fa": "چک",
+      "ps": "چکیا"
+    },
+    "iso2": "CZ",
+    "iso3": "CZE",
+    "numeric": "203",
+    "callingCode": "+420",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "flag": "🇨🇿"
+  },
+  {
+    "id": "ci",
+    "name": {
+      "en": "Côte d’Ivoire",
+      "fa": "ساحل عاج",
+      "ps": "د عاج ساحل"
+    },
+    "iso2": "CI",
+    "iso3": "CIV",
+    "numeric": "384",
+    "callingCode": "+225",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "flag": "🇨🇮"
+  },
+  {
+    "id": "dk",
+    "name": {
+      "en": "Denmark",
+      "fa": "دانمارک",
+      "ps": "ډنمارک"
+    },
+    "iso2": "DK",
+    "iso3": "DNK",
+    "numeric": "208",
+    "callingCode": "+45",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "flag": "🇩🇰"
+  },
+  {
+    "id": "dj",
+    "name": {
+      "en": "Djibouti",
+      "fa": "جیبوتی",
+      "ps": "جبوتي"
+    },
+    "iso2": "DJ",
+    "iso3": "DJI",
+    "numeric": "262",
+    "callingCode": "+253",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "flag": "🇩🇯"
+  },
+  {
+    "id": "dm",
+    "name": {
+      "en": "Dominica",
+      "fa": "دومینیکا",
+      "ps": "دومینیکا"
+    },
+    "iso2": "DM",
+    "iso3": "DMA",
+    "numeric": "212",
+    "callingCode": "+1767",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇩🇲"
+  },
+  {
+    "id": "do",
+    "name": {
+      "en": "Dominican Republic",
+      "fa": "جمهوری دومینیکن",
+      "ps": "جمهوريه ډومينيکن"
+    },
+    "iso2": "DO",
+    "iso3": "DOM",
+    "numeric": "214",
+    "callingCode": "+1809",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇩🇴"
+  },
+  {
+    "id": "ec",
+    "name": {
+      "en": "Ecuador",
+      "fa": "اکوادور",
+      "ps": "اکوادور"
+    },
+    "iso2": "EC",
+    "iso3": "ECU",
+    "numeric": "218",
+    "callingCode": "+593",
+    "region": "Americas",
+    "subregion": "South America",
+    "flag": "🇪🇨"
+  },
+  {
+    "id": "eg",
+    "name": {
+      "en": "Egypt",
+      "fa": "مصر",
+      "ps": "مصر"
+    },
+    "iso2": "EG",
+    "iso3": "EGY",
+    "numeric": "818",
+    "callingCode": "+20",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "flag": "🇪🇬"
+  },
+  {
+    "id": "sv",
+    "name": {
+      "en": "El Salvador",
+      "fa": "السالوادور",
+      "ps": "سالوېډور"
+    },
+    "iso2": "SV",
+    "iso3": "SLV",
+    "numeric": "222",
+    "callingCode": "+503",
+    "region": "Americas",
+    "subregion": "Central America",
+    "flag": "🇸🇻"
+  },
+  {
+    "id": "gq",
+    "name": {
+      "en": "Equatorial Guinea",
+      "fa": "گینهٔ استوایی",
+      "ps": "استوایی ګیني"
+    },
+    "iso2": "GQ",
+    "iso3": "GNQ",
+    "numeric": "226",
+    "callingCode": "+240",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "flag": "🇬🇶"
+  },
+  {
+    "id": "er",
+    "name": {
+      "en": "Eritrea",
+      "fa": "اریتره",
+      "ps": "اریتره"
+    },
+    "iso2": "ER",
+    "iso3": "ERI",
+    "numeric": "232",
+    "callingCode": "+291",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "flag": "🇪🇷"
+  },
+  {
+    "id": "ee",
+    "name": {
+      "en": "Estonia",
+      "fa": "استونی",
+      "ps": "استونیا"
+    },
+    "iso2": "EE",
+    "iso3": "EST",
+    "numeric": "233",
+    "callingCode": "+372",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "flag": "🇪🇪"
+  },
+  {
+    "id": "sz",
+    "name": {
+      "en": "Eswatini",
+      "fa": "اسواتینی",
+      "ps": "اسواټيني"
+    },
+    "iso2": "SZ",
+    "iso3": "SWZ",
+    "numeric": "748",
+    "callingCode": "+268",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "flag": "🇸🇿"
+  },
+  {
+    "id": "et",
+    "name": {
+      "en": "Ethiopia",
+      "fa": "اتیوپی",
+      "ps": "حبشه"
+    },
+    "iso2": "ET",
+    "iso3": "ETH",
+    "numeric": "231",
+    "callingCode": "+251",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "flag": "🇪🇹"
+  },
+  {
+    "id": "fk",
+    "name": {
+      "en": "Falkland Islands",
+      "fa": "جزایر فالکلند",
+      "ps": "فاکلينډ ټاپوګان"
+    },
+    "iso2": "FK",
+    "iso3": "FLK",
+    "numeric": "238",
+    "callingCode": "+500",
+    "region": "Americas",
+    "subregion": "South America",
+    "flag": "🇫🇰"
+  },
+  {
+    "id": "fo",
+    "name": {
+      "en": "Faroe Islands",
+      "fa": "جزایر فارو",
+      "ps": "فارو ټاپو"
+    },
+    "iso2": "FO",
+    "iso3": "FRO",
+    "numeric": "234",
+    "callingCode": "+298",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "flag": "🇫🇴"
+  },
+  {
+    "id": "fj",
+    "name": {
+      "en": "Fiji",
+      "fa": "فیجی",
+      "ps": "فجي"
+    },
+    "iso2": "FJ",
+    "iso3": "FJI",
+    "numeric": "242",
+    "callingCode": "+679",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "flag": "🇫🇯"
+  },
+  {
+    "id": "fi",
+    "name": {
+      "en": "Finland",
+      "fa": "فنلاند",
+      "ps": "فنلینډ"
+    },
+    "iso2": "FI",
+    "iso3": "FIN",
+    "numeric": "246",
+    "callingCode": "+358",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "flag": "🇫🇮"
+  }
+]

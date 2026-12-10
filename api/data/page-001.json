@@ -1,0 +1,377 @@
+[
+  {
+    "id": "af",
+    "name": {
+      "en": "Afghanistan",
+      "fa": "افغانستان",
+      "ps": "افغانستان"
+    },
+    "iso2": "AF",
+    "iso3": "AFG",
+    "numeric": "004",
+    "callingCode": "+93",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "flag": "🇦🇫"
+  },
+  {
+    "id": "al",
+    "name": {
+      "en": "Albania",
+      "fa": "آلبانی",
+      "ps": "البانیه"
+    },
+    "iso2": "AL",
+    "iso3": "ALB",
+    "numeric": "008",
+    "callingCode": "+355",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "flag": "🇦🇱"
+  },
+  {
+    "id": "dz",
+    "name": {
+      "en": "Algeria",
+      "fa": "الجزایر",
+      "ps": "الجزایر"
+    },
+    "iso2": "DZ",
+    "iso3": "DZA",
+    "numeric": "012",
+    "callingCode": "+213",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "flag": "🇩🇿"
+  },
+  {
+    "id": "as",
+    "name": {
+      "en": "American Samoa",
+      "fa": "ساموآی امریکا",
+      "ps": "امریکایی ساماوا"
+    },
+    "iso2": "AS",
+    "iso3": "ASM",
+    "numeric": "016",
+    "callingCode": "+1684",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "flag": "🇦🇸"
+  },
+  {
+    "id": "ad",
+    "name": {
+      "en": "Andorra",
+      "fa": "آندورا",
+      "ps": "اندورا"
+    },
+    "iso2": "AD",
+    "iso3": "AND",
+    "numeric": "020",
+    "callingCode": "+376",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "flag": "🇦🇩"
+  },
+  {
+    "id": "ao",
+    "name": {
+      "en": "Angola",
+      "fa": "آنگولا",
+      "ps": "انګولا"
+    },
+    "iso2": "AO",
+    "iso3": "AGO",
+    "numeric": "024",
+    "callingCode": "+244",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "flag": "🇦🇴"
+  },
+  {
+    "id": "ai",
+    "name": {
+      "en": "Anguilla",
+      "fa": "آنگویلا",
+      "ps": "انګیلا"
+    },
+    "iso2": "AI",
+    "iso3": "AIA",
+    "numeric": "660",
+    "callingCode": "+1264",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇦🇮"
+  },
+  {
+    "id": "aq",
+    "name": {
+      "en": "Antarctica",
+      "fa": "جنوبگان",
+      "ps": "انتارکتیکا"
+    },
+    "iso2": "AQ",
+    "iso3": "ATA",
+    "numeric": "010",
+    "callingCode": "+672",
+    "region": null,
+    "subregion": null,
+    "flag": "🇦🇶"
+  },
+  {
+    "id": "ag",
+    "name": {
+      "en": "Antigua & Barbuda",
+      "fa": "آنتیگوا و باربودا",
+      "ps": "انټيګوا او باربودا"
+    },
+    "iso2": "AG",
+    "iso3": "ATG",
+    "numeric": "028",
+    "callingCode": "+1268",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇦🇬"
+  },
+  {
+    "id": "ar",
+    "name": {
+      "en": "Argentina",
+      "fa": "آرژانتین",
+      "ps": "ارجنټاين"
+    },
+    "iso2": "AR",
+    "iso3": "ARG",
+    "numeric": "032",
+    "callingCode": "+54",
+    "region": "Americas",
+    "subregion": "South America",
+    "flag": "🇦🇷"
+  },
+  {
+    "id": "am",
+    "name": {
+      "en": "Armenia",
+      "fa": "ارمنستان",
+      "ps": "ارمنستان"
+    },
+    "iso2": "AM",
+    "iso3": "ARM",
+    "numeric": "051",
+    "callingCode": "+374",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "flag": "🇦🇲"
+  },
+  {
+    "id": "aw",
+    "name": {
+      "en": "Aruba",
+      "fa": "آروبا",
+      "ps": "آروبا"
+    },
+    "iso2": "AW",
+    "iso3": "ABW",
+    "numeric": "533",
+    "callingCode": "+297",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇦🇼"
+  },
+  {
+    "id": "au",
+    "name": {
+      "en": "Australia",
+      "fa": "استرالیا",
+      "ps": "آسټرالیا"
+    },
+    "iso2": "AU",
+    "iso3": "AUS",
+    "numeric": "036",
+    "callingCode": "+61",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "flag": "🇦🇺"
+  },
+  {
+    "id": "at",
+    "name": {
+      "en": "Austria",
+      "fa": "اتریش",
+      "ps": "اتریش"
+    },
+    "iso2": "AT",
+    "iso3": "AUT",
+    "numeric": "040",
+    "callingCode": "+43",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "flag": "🇦🇹"
+  },
+  {
+    "id": "az",
+    "name": {
+      "en": "Azerbaijan",
+      "fa": "جمهوری آذربایجان",
+      "ps": "اذربايجان"
+    },
+    "iso2": "AZ",
+    "iso3": "AZE",
+    "numeric": "031",
+    "callingCode": "+994",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "flag": "🇦🇿"
+  },
+  {
+    "id": "bs",
+    "name": {
+      "en": "Bahamas",
+      "fa": "باهاما",
+      "ps": "باهماس"
+    },
+    "iso2": "BS",
+    "iso3": "BHS",
+    "numeric": "044",
+    "callingCode": "+1242",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇧🇸"
+  },
+  {
+    "id": "bh",
+    "name": {
+      "en": "Bahrain",
+      "fa": "بحرین",
+      "ps": "بحرين"
+    },
+    "iso2": "BH",
+    "iso3": "BHR",
+    "numeric": "048",
+    "callingCode": "+973",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "flag": "🇧🇭"
+  },
+  {
+    "id": "bd",
+    "name": {
+      "en": "Bangladesh",
+      "fa": "بنگلادش",
+      "ps": "بنگله دېش"
+    },
+    "iso2": "BD",
+    "iso3": "BGD",
+    "numeric": "050",
+    "callingCode": "+880",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "flag": "🇧🇩"
+  },
+  {
+    "id": "bb",
+    "name": {
+      "en": "Barbados",
+      "fa": "باربادوس",
+      "ps": "باربادوس"
+    },
+    "iso2": "BB",
+    "iso3": "BRB",
+    "numeric": "052",
+    "callingCode": "+1246",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇧🇧"
+  },
+  {
+    "id": "by",
+    "name": {
+      "en": "Belarus",
+      "fa": "بلاروس",
+      "ps": "بیلاروس"
+    },
+    "iso2": "BY",
+    "iso3": "BLR",
+    "numeric": "112",
+    "callingCode": "+375",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "flag": "🇧🇾"
+  },
+  {
+    "id": "be",
+    "name": {
+      "en": "Belgium",
+      "fa": "بلژیک",
+      "ps": "بیلجیم"
+    },
+    "iso2": "BE",
+    "iso3": "BEL",
+    "numeric": "056",
+    "callingCode": "+32",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "flag": "🇧🇪"
+  },
+  {
+    "id": "bz",
+    "name": {
+      "en": "Belize",
+      "fa": "بلیز",
+      "ps": "بلیز"
+    },
+    "iso2": "BZ",
+    "iso3": "BLZ",
+    "numeric": "084",
+    "callingCode": "+501",
+    "region": "Americas",
+    "subregion": "Central America",
+    "flag": "🇧🇿"
+  },
+  {
+    "id": "bj",
+    "name": {
+      "en": "Benin",
+      "fa": "بنین",
+      "ps": "بینن"
+    },
+    "iso2": "BJ",
+    "iso3": "BEN",
+    "numeric": "204",
+    "callingCode": "+229",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "flag": "🇧🇯"
+  },
+  {
+    "id": "bm",
+    "name": {
+      "en": "Bermuda",
+      "fa": "برمودا",
+      "ps": "برمودا"
+    },
+    "iso2": "BM",
+    "iso3": "BMU",
+    "numeric": "060",
+    "callingCode": "+1441",
+    "region": "Americas",
+    "subregion": "Northern America",
+    "flag": "🇧🇲"
+  },
+  {
+    "id": "bt",
+    "name": {
+      "en": "Bhutan",
+      "fa": "بوتان",
+      "ps": "بهوټان"
+    },
+    "iso2": "BT",
+    "iso3": "BTN",
+    "numeric": "064",
+    "callingCode": "+975",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "flag": "🇧🇹"
+  }
+]

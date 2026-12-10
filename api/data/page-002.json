@@ -1,0 +1,377 @@
+[
+  {
+    "id": "bo",
+    "name": {
+      "en": "Bolivia",
+      "fa": "بولیوی",
+      "ps": "بولیویا"
+    },
+    "iso2": "BO",
+    "iso3": "BOL",
+    "numeric": "068",
+    "callingCode": "+591",
+    "region": "Americas",
+    "subregion": "South America",
+    "flag": "🇧🇴"
+  },
+  {
+    "id": "bq",
+    "name": {
+      "en": "Caribbean Netherlands",
+      "fa": "جزایر کارائیب هلند",
+      "ps": "کیریبین هالینډ"
+    },
+    "iso2": "BQ",
+    "iso3": "BES",
+    "numeric": "535",
+    "callingCode": "+599",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇧🇶"
+  },
+  {
+    "id": "ba",
+    "name": {
+      "en": "Bosnia & Herzegovina",
+      "fa": "بوسنی و هرزگوین",
+      "ps": "بوسنيا او هېرزګوينا"
+    },
+    "iso2": "BA",
+    "iso3": "BIH",
+    "numeric": "070",
+    "callingCode": "+387",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "flag": "🇧🇦"
+  },
+  {
+    "id": "bw",
+    "name": {
+      "en": "Botswana",
+      "fa": "بوتسوانا",
+      "ps": "بوتسوانه"
+    },
+    "iso2": "BW",
+    "iso3": "BWA",
+    "numeric": "072",
+    "callingCode": "+267",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "flag": "🇧🇼"
+  },
+  {
+    "id": "bv",
+    "name": {
+      "en": "Bouvet Island",
+      "fa": "جزیرهٔ بووه",
+      "ps": "بوویټ ټاپو"
+    },
+    "iso2": "BV",
+    "iso3": "BVT",
+    "numeric": "074",
+    "callingCode": null,
+    "region": "Americas",
+    "subregion": "South America",
+    "flag": "🇧🇻"
+  },
+  {
+    "id": "br",
+    "name": {
+      "en": "Brazil",
+      "fa": "برزیل",
+      "ps": "برازیل"
+    },
+    "iso2": "BR",
+    "iso3": "BRA",
+    "numeric": "076",
+    "callingCode": "+55",
+    "region": "Americas",
+    "subregion": "South America",
+    "flag": "🇧🇷"
+  },
+  {
+    "id": "io",
+    "name": {
+      "en": "British Indian Ocean Territory",
+      "fa": "قلمرو بریتانیا در اقیانوس هند",
+      "ps": "د برتانوي هند سمندري سيمه"
+    },
+    "iso2": "IO",
+    "iso3": "IOT",
+    "numeric": "086",
+    "callingCode": "+246",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "flag": "🇮🇴"
+  },
+  {
+    "id": "bn",
+    "name": {
+      "en": "Brunei",
+      "fa": "برونئی",
+      "ps": "برونائي"
+    },
+    "iso2": "BN",
+    "iso3": "BRN",
+    "numeric": "096",
+    "callingCode": "+673",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "flag": "🇧🇳"
+  },
+  {
+    "id": "bg",
+    "name": {
+      "en": "Bulgaria",
+      "fa": "بلغارستان",
+      "ps": "بلغاریه"
+    },
+    "iso2": "BG",
+    "iso3": "BGR",
+    "numeric": "100",
+    "callingCode": "+359",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "flag": "🇧🇬"
+  },
+  {
+    "id": "bf",
+    "name": {
+      "en": "Burkina Faso",
+      "fa": "بورکینافاسو",
+      "ps": "بورکینا فاسو"
+    },
+    "iso2": "BF",
+    "iso3": "BFA",
+    "numeric": "854",
+    "callingCode": "+226",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "flag": "🇧🇫"
+  },
+  {
+    "id": "bi",
+    "name": {
+      "en": "Burundi",
+      "fa": "بوروندی",
+      "ps": "بروندي"
+    },
+    "iso2": "BI",
+    "iso3": "BDI",
+    "numeric": "108",
+    "callingCode": "+257",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "flag": "🇧🇮"
+  },
+  {
+    "id": "cv",
+    "name": {
+      "en": "Cape Verde",
+      "fa": "کیپ‌ورد",
+      "ps": "کیپ ورد"
+    },
+    "iso2": "CV",
+    "iso3": "CPV",
+    "numeric": "132",
+    "callingCode": "+238",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "flag": "🇨🇻"
+  },
+  {
+    "id": "kh",
+    "name": {
+      "en": "Cambodia",
+      "fa": "کامبوج",
+      "ps": "کمبودیا"
+    },
+    "iso2": "KH",
+    "iso3": "KHM",
+    "numeric": "116",
+    "callingCode": "+855",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "flag": "🇰🇭"
+  },
+  {
+    "id": "cm",
+    "name": {
+      "en": "Cameroon",
+      "fa": "کامرون",
+      "ps": "کامرون"
+    },
+    "iso2": "CM",
+    "iso3": "CMR",
+    "numeric": "120",
+    "callingCode": "+237",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "flag": "🇨🇲"
+  },
+  {
+    "id": "ca",
+    "name": {
+      "en": "Canada",
+      "fa": "کانادا",
+      "ps": "کاناډا"
+    },
+    "iso2": "CA",
+    "iso3": "CAN",
+    "numeric": "124",
+    "callingCode": "+1",
+    "region": "Americas",
+    "subregion": "Northern America",
+    "flag": "🇨🇦"
+  },
+  {
+    "id": "ky",
+    "name": {
+      "en": "Cayman Islands",
+      "fa": "جزایر کِیمن",
+      "ps": "کیمان ټاپوګان"
+    },
+    "iso2": "KY",
+    "iso3": "CYM",
+    "numeric": "136",
+    "callingCode": "+1345",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇰🇾"
+  },
+  {
+    "id": "cf",
+    "name": {
+      "en": "Central African Republic",
+      "fa": "جمهوری افریقای مرکزی",
+      "ps": "وسطي افريقا جمهور"
+    },
+    "iso2": "CF",
+    "iso3": "CAF",
+    "numeric": "140",
+    "callingCode": "+236",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "flag": "🇨🇫"
+  },
+  {
+    "id": "td",
+    "name": {
+      "en": "Chad",
+      "fa": "چاد",
+      "ps": "چاډ"
+    },
+    "iso2": "TD",
+    "iso3": "TCD",
+    "numeric": "148",
+    "callingCode": "+235",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "flag": "🇹🇩"
+  },
+  {
+    "id": "cl",
+    "name": {
+      "en": "Chile",
+      "fa": "شیلی",
+      "ps": "چیلي"
+    },
+    "iso2": "CL",
+    "iso3": "CHL",
+    "numeric": "152",
+    "callingCode": "+56",
+    "region": "Americas",
+    "subregion": "South America",
+    "flag": "🇨🇱"
+  },
+  {
+    "id": "cn",
+    "name": {
+      "en": "China",
+      "fa": "چین",
+      "ps": "چین"
+    },
+    "iso2": "CN",
+    "iso3": "CHN",
+    "numeric": "156",
+    "callingCode": "+86",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "flag": "🇨🇳"
+  },
+  {
+    "id": "cx",
+    "name": {
+      "en": "Christmas Island",
+      "fa": "جزیرهٔ کریسمس",
+      "ps": "د کريسمس ټاپو"
+    },
+    "iso2": "CX",
+    "iso3": "CXR",
+    "numeric": "162",
+    "callingCode": "+61",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "flag": "🇨🇽"
+  },
+  {
+    "id": "cc",
+    "name": {
+      "en": "Cocos (Keeling) Islands",
+      "fa": "جزایر کوکوس",
+      "ps": "کوکوز (کيلنګ) ټاپوګان"
+    },
+    "iso2": "CC",
+    "iso3": "CCK",
+    "numeric": "166",
+    "callingCode": "+61",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "flag": "🇨🇨"
+  },
+  {
+    "id": "co",
+    "name": {
+      "en": "Colombia",
+      "fa": "کلمبیا",
+      "ps": "کولمبیا"
+    },
+    "iso2": "CO",
+    "iso3": "COL",
+    "numeric": "170",
+    "callingCode": "+57",
+    "region": "Americas",
+    "subregion": "South America",
+    "flag": "🇨🇴"
+  },
+  {
+    "id": "km",
+    "name": {
+      "en": "Comoros",
+      "fa": "کومور",
+      "ps": "کوموروس"
+    },
+    "iso2": "KM",
+    "iso3": "COM",
+    "numeric": "174",
+    "callingCode": "+269",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "flag": "🇰🇲"
+  },
+  {
+    "id": "cg",
+    "name": {
+      "en": "Congo - Brazzaville",
+      "fa": "کنگو - برازویل",
+      "ps": "کانګو - بروزوییل"
+    },
+    "iso2": "CG",
+    "iso3": "COG",
+    "numeric": "178",
+    "callingCode": "+242",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "flag": "🇨🇬"
+  }
+]

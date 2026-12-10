@@ -1,0 +1,377 @@
+[
+  {
+    "id": "fr",
+    "name": {
+      "en": "France",
+      "fa": "فرانسه",
+      "ps": "فرانسه"
+    },
+    "iso2": "FR",
+    "iso3": "FRA",
+    "numeric": "250",
+    "callingCode": "+33",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "flag": "🇫🇷"
+  },
+  {
+    "id": "gf",
+    "name": {
+      "en": "French Guiana",
+      "fa": "گویان فرانسه",
+      "ps": "فرانسوي ګانا"
+    },
+    "iso2": "GF",
+    "iso3": "GUF",
+    "numeric": "254",
+    "callingCode": "+594",
+    "region": "Americas",
+    "subregion": "South America",
+    "flag": "🇬🇫"
+  },
+  {
+    "id": "pf",
+    "name": {
+      "en": "French Polynesia",
+      "fa": "پلی‌نزی فرانسه",
+      "ps": "فرانسوي پولينيسيا"
+    },
+    "iso2": "PF",
+    "iso3": "PYF",
+    "numeric": "258",
+    "callingCode": "+689",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "flag": "🇵🇫"
+  },
+  {
+    "id": "tf",
+    "name": {
+      "en": "French Southern Territories",
+      "fa": "سرزمین‌های جنوبی فرانسه",
+      "ps": "د فرانسې جنوبي سیمې"
+    },
+    "iso2": "TF",
+    "iso3": "ATF",
+    "numeric": "260",
+    "callingCode": null,
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "flag": "🇹🇫"
+  },
+  {
+    "id": "ga",
+    "name": {
+      "en": "Gabon",
+      "fa": "گابن",
+      "ps": "ګابن"
+    },
+    "iso2": "GA",
+    "iso3": "GAB",
+    "numeric": "266",
+    "callingCode": "+241",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "flag": "🇬🇦"
+  },
+  {
+    "id": "gm",
+    "name": {
+      "en": "Gambia",
+      "fa": "گامبیا",
+      "ps": "ګامبیا"
+    },
+    "iso2": "GM",
+    "iso3": "GMB",
+    "numeric": "270",
+    "callingCode": "+220",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "flag": "🇬🇲"
+  },
+  {
+    "id": "ge",
+    "name": {
+      "en": "Georgia",
+      "fa": "گرجستان",
+      "ps": "گورجستان"
+    },
+    "iso2": "GE",
+    "iso3": "GEO",
+    "numeric": "268",
+    "callingCode": "+995",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "flag": "🇬🇪"
+  },
+  {
+    "id": "de",
+    "name": {
+      "en": "Germany",
+      "fa": "آلمان",
+      "ps": "المان"
+    },
+    "iso2": "DE",
+    "iso3": "DEU",
+    "numeric": "276",
+    "callingCode": "+49",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "flag": "🇩🇪"
+  },
+  {
+    "id": "gh",
+    "name": {
+      "en": "Ghana",
+      "fa": "غنا",
+      "ps": "ګانا"
+    },
+    "iso2": "GH",
+    "iso3": "GHA",
+    "numeric": "288",
+    "callingCode": "+233",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "flag": "🇬🇭"
+  },
+  {
+    "id": "gi",
+    "name": {
+      "en": "Gibraltar",
+      "fa": "جبل‌الطارق",
+      "ps": "جبل الطارق"
+    },
+    "iso2": "GI",
+    "iso3": "GIB",
+    "numeric": "292",
+    "callingCode": "+350",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "flag": "🇬🇮"
+  },
+  {
+    "id": "gr",
+    "name": {
+      "en": "Greece",
+      "fa": "یونان",
+      "ps": "یونان"
+    },
+    "iso2": "GR",
+    "iso3": "GRC",
+    "numeric": "300",
+    "callingCode": "+30",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "flag": "🇬🇷"
+  },
+  {
+    "id": "gl",
+    "name": {
+      "en": "Greenland",
+      "fa": "گرینلند",
+      "ps": "ګرینلینډ"
+    },
+    "iso2": "GL",
+    "iso3": "GRL",
+    "numeric": "304",
+    "callingCode": "+299",
+    "region": "Americas",
+    "subregion": "Northern America",
+    "flag": "🇬🇱"
+  },
+  {
+    "id": "gd",
+    "name": {
+      "en": "Grenada",
+      "fa": "گرنادا",
+      "ps": "ګرنادا"
+    },
+    "iso2": "GD",
+    "iso3": "GRD",
+    "numeric": "308",
+    "callingCode": "+1473",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇬🇩"
+  },
+  {
+    "id": "gp",
+    "name": {
+      "en": "Guadeloupe",
+      "fa": "گوادلوپ",
+      "ps": "ګوادلوپ"
+    },
+    "iso2": "GP",
+    "iso3": "GLP",
+    "numeric": "312",
+    "callingCode": "+590",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇬🇵"
+  },
+  {
+    "id": "gu",
+    "name": {
+      "en": "Guam",
+      "fa": "گوام",
+      "ps": "ګوام"
+    },
+    "iso2": "GU",
+    "iso3": "GUM",
+    "numeric": "316",
+    "callingCode": "+1671",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "flag": "🇬🇺"
+  },
+  {
+    "id": "gt",
+    "name": {
+      "en": "Guatemala",
+      "fa": "گواتمالا",
+      "ps": "ګواتیمالا"
+    },
+    "iso2": "GT",
+    "iso3": "GTM",
+    "numeric": "320",
+    "callingCode": "+502",
+    "region": "Americas",
+    "subregion": "Central America",
+    "flag": "🇬🇹"
+  },
+  {
+    "id": "gg",
+    "name": {
+      "en": "Guernsey",
+      "fa": "گرنزی",
+      "ps": "ګرنسي"
+    },
+    "iso2": "GG",
+    "iso3": "GGY",
+    "numeric": "831",
+    "callingCode": "+44",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "flag": "🇬🇬"
+  },
+  {
+    "id": "gn",
+    "name": {
+      "en": "Guinea",
+      "fa": "گینه",
+      "ps": "ګینه"
+    },
+    "iso2": "GN",
+    "iso3": "GIN",
+    "numeric": "324",
+    "callingCode": "+224",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "flag": "🇬🇳"
+  },
+  {
+    "id": "gw",
+    "name": {
+      "en": "Guinea-Bissau",
+      "fa": "گینهٔ بیسائو",
+      "ps": "ګینه بیسو"
+    },
+    "iso2": "GW",
+    "iso3": "GNB",
+    "numeric": "624",
+    "callingCode": "+245",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "flag": "🇬🇼"
+  },
+  {
+    "id": "gy",
+    "name": {
+      "en": "Guyana",
+      "fa": "گویان",
+      "ps": "ګیانا"
+    },
+    "iso2": "GY",
+    "iso3": "GUY",
+    "numeric": "328",
+    "callingCode": "+592",
+    "region": "Americas",
+    "subregion": "South America",
+    "flag": "🇬🇾"
+  },
+  {
+    "id": "ht",
+    "name": {
+      "en": "Haiti",
+      "fa": "هائیتی",
+      "ps": "هایټي"
+    },
+    "iso2": "HT",
+    "iso3": "HTI",
+    "numeric": "332",
+    "callingCode": "+509",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇭🇹"
+  },
+  {
+    "id": "hm",
+    "name": {
+      "en": "Heard & McDonald Islands",
+      "fa": "هرد و جزایر مک‌دونالد",
+      "ps": "هارډ او ميکډانلډ ټاپوګان"
+    },
+    "iso2": "HM",
+    "iso3": "HMD",
+    "numeric": "334",
+    "callingCode": null,
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "flag": "🇭🇲"
+  },
+  {
+    "id": "va",
+    "name": {
+      "en": "Vatican City",
+      "fa": "واتیکان",
+      "ps": "واتیکان ښار"
+    },
+    "iso2": "VA",
+    "iso3": "VAT",
+    "numeric": "336",
+    "callingCode": "+39",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "flag": "🇻🇦"
+  },
+  {
+    "id": "hn",
+    "name": {
+      "en": "Honduras",
+      "fa": "هندوراس",
+      "ps": "هانډوراس"
+    },
+    "iso2": "HN",
+    "iso3": "HND",
+    "numeric": "340",
+    "callingCode": "+504",
+    "region": "Americas",
+    "subregion": "Central America",
+    "flag": "🇭🇳"
+  },
+  {
+    "id": "hk",
+    "name": {
+      "en": "Hong Kong SAR China",
+      "fa": "هنگ‌کنگ، منطقهٔ ویژهٔ اداری چین",
+      "ps": "هانګ کانګ SAR چین"
+    },
+    "iso2": "HK",
+    "iso3": "HKG",
+    "numeric": "344",
+    "callingCode": "+852",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "flag": "🇭🇰"
+  }
+]

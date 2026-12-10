@@ -1,0 +1,377 @@
+[
+  {
+    "id": "lr",
+    "name": {
+      "en": "Liberia",
+      "fa": "لیبریا",
+      "ps": "لايبيريا"
+    },
+    "iso2": "LR",
+    "iso3": "LBR",
+    "numeric": "430",
+    "callingCode": "+231",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "flag": "🇱🇷"
+  },
+  {
+    "id": "ly",
+    "name": {
+      "en": "Libya",
+      "fa": "لیبی",
+      "ps": "لیبیا"
+    },
+    "iso2": "LY",
+    "iso3": "LBY",
+    "numeric": "434",
+    "callingCode": "+218",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "flag": "🇱🇾"
+  },
+  {
+    "id": "li",
+    "name": {
+      "en": "Liechtenstein",
+      "fa": "لیختن‌اشتاین",
+      "ps": "لیختن اشتاین"
+    },
+    "iso2": "LI",
+    "iso3": "LIE",
+    "numeric": "438",
+    "callingCode": "+423",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "flag": "🇱🇮"
+  },
+  {
+    "id": "lt",
+    "name": {
+      "en": "Lithuania",
+      "fa": "لیتوانی",
+      "ps": "لیتوانیا"
+    },
+    "iso2": "LT",
+    "iso3": "LTU",
+    "numeric": "440",
+    "callingCode": "+370",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "flag": "🇱🇹"
+  },
+  {
+    "id": "lu",
+    "name": {
+      "en": "Luxembourg",
+      "fa": "لوکزامبورگ",
+      "ps": "لوګزامبورګ"
+    },
+    "iso2": "LU",
+    "iso3": "LUX",
+    "numeric": "442",
+    "callingCode": "+352",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "flag": "🇱🇺"
+  },
+  {
+    "id": "mo",
+    "name": {
+      "en": "Macao SAR China",
+      "fa": "ماکائو، منطقهٔ ویژهٔ اداری چین",
+      "ps": "مکاو SAR چین"
+    },
+    "iso2": "MO",
+    "iso3": "MAC",
+    "numeric": "446",
+    "callingCode": "+853",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "flag": "🇲🇴"
+  },
+  {
+    "id": "mg",
+    "name": {
+      "en": "Madagascar",
+      "fa": "ماداگاسکار",
+      "ps": "مدغاسکر"
+    },
+    "iso2": "MG",
+    "iso3": "MDG",
+    "numeric": "450",
+    "callingCode": "+261",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "flag": "🇲🇬"
+  },
+  {
+    "id": "mw",
+    "name": {
+      "en": "Malawi",
+      "fa": "مالاوی",
+      "ps": "مالاوي"
+    },
+    "iso2": "MW",
+    "iso3": "MWI",
+    "numeric": "454",
+    "callingCode": "+265",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "flag": "🇲🇼"
+  },
+  {
+    "id": "my",
+    "name": {
+      "en": "Malaysia",
+      "fa": "مالزی",
+      "ps": "مالیزیا"
+    },
+    "iso2": "MY",
+    "iso3": "MYS",
+    "numeric": "458",
+    "callingCode": "+60",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "flag": "🇲🇾"
+  },
+  {
+    "id": "mv",
+    "name": {
+      "en": "Maldives",
+      "fa": "مالدیو",
+      "ps": "مالديپ"
+    },
+    "iso2": "MV",
+    "iso3": "MDV",
+    "numeric": "462",
+    "callingCode": "+960",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "flag": "🇲🇻"
+  },
+  {
+    "id": "ml",
+    "name": {
+      "en": "Mali",
+      "fa": "مالی",
+      "ps": "مالي"
+    },
+    "iso2": "ML",
+    "iso3": "MLI",
+    "numeric": "466",
+    "callingCode": "+223",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "flag": "🇲🇱"
+  },
+  {
+    "id": "mt",
+    "name": {
+      "en": "Malta",
+      "fa": "مالت",
+      "ps": "مالټا"
+    },
+    "iso2": "MT",
+    "iso3": "MLT",
+    "numeric": "470",
+    "callingCode": "+356",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "flag": "🇲🇹"
+  },
+  {
+    "id": "mh",
+    "name": {
+      "en": "Marshall Islands",
+      "fa": "جزایر مارشال",
+      "ps": "مارشل ټاپوګان"
+    },
+    "iso2": "MH",
+    "iso3": "MHL",
+    "numeric": "584",
+    "callingCode": "+692",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "flag": "🇲🇭"
+  },
+  {
+    "id": "mq",
+    "name": {
+      "en": "Martinique",
+      "fa": "مارتینیک",
+      "ps": "مارټینیک"
+    },
+    "iso2": "MQ",
+    "iso3": "MTQ",
+    "numeric": "474",
+    "callingCode": "+596",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇲🇶"
+  },
+  {
+    "id": "mr",
+    "name": {
+      "en": "Mauritania",
+      "fa": "موریتانی",
+      "ps": "موریتانیا"
+    },
+    "iso2": "MR",
+    "iso3": "MRT",
+    "numeric": "478",
+    "callingCode": "+222",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "flag": "🇲🇷"
+  },
+  {
+    "id": "mu",
+    "name": {
+      "en": "Mauritius",
+      "fa": "موریس",
+      "ps": "موریشیس"
+    },
+    "iso2": "MU",
+    "iso3": "MUS",
+    "numeric": "480",
+    "callingCode": "+230",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "flag": "🇲🇺"
+  },
+  {
+    "id": "yt",
+    "name": {
+      "en": "Mayotte",
+      "fa": "مایوت",
+      "ps": "مايوټ"
+    },
+    "iso2": "YT",
+    "iso3": "MYT",
+    "numeric": "175",
+    "callingCode": "+262",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "flag": "🇾🇹"
+  },
+  {
+    "id": "mx",
+    "name": {
+      "en": "Mexico",
+      "fa": "مکزیک",
+      "ps": "میکسیکو"
+    },
+    "iso2": "MX",
+    "iso3": "MEX",
+    "numeric": "484",
+    "callingCode": "+52",
+    "region": "Americas",
+    "subregion": "Central America",
+    "flag": "🇲🇽"
+  },
+  {
+    "id": "fm",
+    "name": {
+      "en": "Micronesia",
+      "fa": "میکرونزی",
+      "ps": "میکرونیزیا"
+    },
+    "iso2": "FM",
+    "iso3": "FSM",
+    "numeric": "583",
+    "callingCode": "+691",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "flag": "🇫🇲"
+  },
+  {
+    "id": "md",
+    "name": {
+      "en": "Moldova",
+      "fa": "مولداوی",
+      "ps": "مولدوا"
+    },
+    "iso2": "MD",
+    "iso3": "MDA",
+    "numeric": "498",
+    "callingCode": "+373",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "flag": "🇲🇩"
+  },
+  {
+    "id": "mc",
+    "name": {
+      "en": "Monaco",
+      "fa": "موناکو",
+      "ps": "موناکو"
+    },
+    "iso2": "MC",
+    "iso3": "MCO",
+    "numeric": "492",
+    "callingCode": "+377",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "flag": "🇲🇨"
+  },
+  {
+    "id": "mn",
+    "name": {
+      "en": "Mongolia",
+      "fa": "مغولستان",
+      "ps": "منګوليا"
+    },
+    "iso2": "MN",
+    "iso3": "MNG",
+    "numeric": "496",
+    "callingCode": "+976",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "flag": "🇲🇳"
+  },
+  {
+    "id": "me",
+    "name": {
+      "en": "Montenegro",
+      "fa": "مونته‌نگرو",
+      "ps": "مونټینیګرو"
+    },
+    "iso2": "ME",
+    "iso3": "MNE",
+    "numeric": "499",
+    "callingCode": "+382",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "flag": "🇲🇪"
+  },
+  {
+    "id": "ms",
+    "name": {
+      "en": "Montserrat",
+      "fa": "مونت‌سرات",
+      "ps": "مانټیسیرت"
+    },
+    "iso2": "MS",
+    "iso3": "MSR",
+    "numeric": "500",
+    "callingCode": "+1664",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇲🇸"
+  },
+  {
+    "id": "ma",
+    "name": {
+      "en": "Morocco",
+      "fa": "مراکش",
+      "ps": "مراکش"
+    },
+    "iso2": "MA",
+    "iso3": "MAR",
+    "numeric": "504",
+    "callingCode": "+212",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "flag": "🇲🇦"
+  }
+]

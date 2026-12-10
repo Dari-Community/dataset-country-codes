@@ -1,0 +1,52 @@
+{
+  "id": "country-codes",
+  "title": "کد کشورهای جهان",
+  "description": "یک API عمومی و رایگان برای دریافت نام کشورها به دری، انگلیسی و پشتو، همراه با کدهای استاندارد و شماره تماس بین‌المللی",
+  "updatedAt": "2026-12-10",
+  "sourceNote": "ISO identifiers from pycountry; localized country/territory names from CLDR via Babel; calling codes compiled from CountryInfo and supplemented for missing ISO territories. Shared calling codes are valid. Verify against current ITU E.164 assignments before production use.",
+  "count": 249,
+  "recordsKey": "countries",
+  "pageSize": 25,
+  "pages": [
+    {
+      "url": "./api/data/page-001.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-002.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-003.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-004.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-005.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-006.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-007.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-008.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-009.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-010.json",
+      "count": 24
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+[
+  {
+    "id": "pn",
+    "name": {
+      "en": "Pitcairn Islands",
+      "fa": "جزایر پیت‌کرن",
+      "ps": "پيټکيرن ټاپوګان"
+    },
+    "iso2": "PN",
+    "iso3": "PCN",
+    "numeric": "612",
+    "callingCode": "+64",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "flag": "🇵🇳"
+  },
+  {
+    "id": "pl",
+    "name": {
+      "en": "Poland",
+      "fa": "لهستان",
+      "ps": "پولنډ"
+    },
+    "iso2": "PL",
+    "iso3": "POL",
+    "numeric": "616",
+    "callingCode": "+48",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "flag": "🇵🇱"
+  },
+  {
+    "id": "pt",
+    "name": {
+      "en": "Portugal",
+      "fa": "پرتغال",
+      "ps": "پورتګال"
+    },
+    "iso2": "PT",
+    "iso3": "PRT",
+    "numeric": "620",
+    "callingCode": "+351",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "flag": "🇵🇹"
+  },
+  {
+    "id": "pr",
+    "name": {
+      "en": "Puerto Rico",
+      "fa": "پورتوریکو",
+      "ps": "پورتو ریکو"
+    },
+    "iso2": "PR",
+    "iso3": "PRI",
+    "numeric": "630",
+    "callingCode": "+1787",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇵🇷"
+  },
+  {
+    "id": "qa",
+    "name": {
+      "en": "Qatar",
+      "fa": "قطر",
+      "ps": "قطر"
+    },
+    "iso2": "QA",
+    "iso3": "QAT",
+    "numeric": "634",
+    "callingCode": "+974",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "flag": "🇶🇦"
+  },
+  {
+    "id": "ro",
+    "name": {
+      "en": "Romania",
+      "fa": "رومانی",
+      "ps": "رومانیا"
+    },
+    "iso2": "RO",
+    "iso3": "ROU",
+    "numeric": "642",
+    "callingCode": "+40",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "flag": "🇷🇴"
+  },
+  {
+    "id": "ru",
+    "name": {
+      "en": "Russia",
+      "fa": "روسیه",
+      "ps": "روسیه"
+    },
+    "iso2": "RU",
+    "iso3": "RUS",
+    "numeric": "643",
+    "callingCode": "+7",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "flag": "🇷🇺"
+  },
+  {
+    "id": "rw",
+    "name": {
+      "en": "Rwanda",
+      "fa": "رواندا",
+      "ps": "روندا"
+    },
+    "iso2": "RW",
+    "iso3": "RWA",
+    "numeric": "646",
+    "callingCode": "+250",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "flag": "🇷🇼"
+  },
+  {
+    "id": "re",
+    "name": {
+      "en": "Réunion",
+      "fa": "رئونیون",
+      "ps": "ریونین"
+    },
+    "iso2": "RE",
+    "iso3": "REU",
+    "numeric": "638",
+    "callingCode": "+262",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "flag": "🇷🇪"
+  },
+  {
+    "id": "bl",
+    "name": {
+      "en": "St. Barthélemy",
+      "fa": "سن بارتلمی",
+      "ps": "سينټ بارتيلمي"
+    },
+    "iso2": "BL",
+    "iso3": "BLM",
+    "numeric": "652",
+    "callingCode": "+590",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇧🇱"
+  },
+  {
+    "id": "sh",
+    "name": {
+      "en": "St. Helena",
+      "fa": "سنت هلن",
+      "ps": "سینټ هیلینا"
+    },
+    "iso2": "SH",
+    "iso3": "SHN",
+    "numeric": "654",
+    "callingCode": "+290",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "flag": "🇸🇭"
+  },
+  {
+    "id": "kn",
+    "name": {
+      "en": "St. Kitts & Nevis",
+      "fa": "سنت کیتس و نویس",
+      "ps": "سینټ کټس او نیویس"
+    },
+    "iso2": "KN",
+    "iso3": "KNA",
+    "numeric": "659",
+    "callingCode": "+1869",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇰🇳"
+  },
+  {
+    "id": "lc",
+    "name": {
+      "en": "St. Lucia",
+      "fa": "سنت لوسیا",
+      "ps": "سینټ لوسیا"
+    },
+    "iso2": "LC",
+    "iso3": "LCA",
+    "numeric": "662",
+    "callingCode": "+1758",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇱🇨"
+  },
+  {
+    "id": "mf",
+    "name": {
+      "en": "St. Martin",
+      "fa": "سنت مارتین",
+      "ps": "سینټ مارټن"
+    },
+    "iso2": "MF",
+    "iso3": "MAF",
+    "numeric": "663",
+    "callingCode": "+590",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇲🇫"
+  },
+  {
+    "id": "pm",
+    "name": {
+      "en": "St. Pierre & Miquelon",
+      "fa": "سن پیر و میکلن",
+      "ps": "سینټ پییر او میکولون"
+    },
+    "iso2": "PM",
+    "iso3": "SPM",
+    "numeric": "666",
+    "callingCode": "+508",
+    "region": "Americas",
+    "subregion": "Northern America",
+    "flag": "🇵🇲"
+  },
+  {
+    "id": "vc",
+    "name": {
+      "en": "St. Vincent & Grenadines",
+      "fa": "سنت وینسنت و گرنادین",
+      "ps": "سینټ ویسنټینټ او ګرینډینز"
+    },
+    "iso2": "VC",
+    "iso3": "VCT",
+    "numeric": "670",
+    "callingCode": "+1784",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇻🇨"
+  },
+  {
+    "id": "ws",
+    "name": {
+      "en": "Samoa",
+      "fa": "ساموآ",
+      "ps": "ساماوا"
+    },
+    "iso2": "WS",
+    "iso3": "WSM",
+    "numeric": "882",
+    "callingCode": "+685",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "flag": "🇼🇸"
+  },
+  {
+    "id": "sm",
+    "name": {
+      "en": "San Marino",
+      "fa": "سان‌مارینو",
+      "ps": "سان مارینو"
+    },
+    "iso2": "SM",
+    "iso3": "SMR",
+    "numeric": "674",
+    "callingCode": "+378",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "flag": "🇸🇲"
+  },
+  {
+    "id": "st",
+    "name": {
+      "en": "São Tomé & Príncipe",
+      "fa": "سائوتومه و پرینسیپ",
+      "ps": "ساو ټیم او پرنسیپ"
+    },
+    "iso2": "ST",
+    "iso3": "STP",
+    "numeric": "678",
+    "callingCode": "+239",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "flag": "🇸🇹"
+  },
+  {
+    "id": "sa",
+    "name": {
+      "en": "Saudi Arabia",
+      "fa": "عربستان سعودی",
+      "ps": "سعودي عربستان"
+    },
+    "iso2": "SA",
+    "iso3": "SAU",
+    "numeric": "682",
+    "callingCode": "+966",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "flag": "🇸🇦"
+  },
+  {
+    "id": "sn",
+    "name": {
+      "en": "Senegal",
+      "fa": "سنگال",
+      "ps": "سينيګال"
+    },
+    "iso2": "SN",
+    "iso3": "SEN",
+    "numeric": "686",
+    "callingCode": "+221",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "flag": "🇸🇳"
+  },
+  {
+    "id": "rs",
+    "name": {
+      "en": "Serbia",
+      "fa": "صربستان",
+      "ps": "سربيا"
+    },
+    "iso2": "RS",
+    "iso3": "SRB",
+    "numeric": "688",
+    "callingCode": "+381",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "flag": "🇷🇸"
+  },
+  {
+    "id": "sc",
+    "name": {
+      "en": "Seychelles",
+      "fa": "سیشل",
+      "ps": "سیچیلیس"
+    },
+    "iso2": "SC",
+    "iso3": "SYC",
+    "numeric": "690",
+    "callingCode": "+248",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "flag": "🇸🇨"
+  },
+  {
+    "id": "sl",
+    "name": {
+      "en": "Sierra Leone",
+      "fa": "سیرالئون",
+      "ps": "سییرا لیون"
+    },
+    "iso2": "SL",
+    "iso3": "SLE",
+    "numeric": "694",
+    "callingCode": "+232",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "flag": "🇸🇱"
+  },
+  {
+    "id": "sg",
+    "name": {
+      "en": "Singapore",
+      "fa": "سنگاپور",
+      "ps": "سينگاپور"
+    },
+    "iso2": "SG",
+    "iso3": "SGP",
+    "numeric": "702",
+    "callingCode": "+65",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "flag": "🇸🇬"
+  }
+]

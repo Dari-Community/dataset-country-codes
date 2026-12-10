@@ -1,0 +1,377 @@
+[
+  {
+    "id": "hu",
+    "name": {
+      "en": "Hungary",
+      "fa": "مجارستان",
+      "ps": "مجارستان"
+    },
+    "iso2": "HU",
+    "iso3": "HUN",
+    "numeric": "348",
+    "callingCode": "+36",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "flag": "🇭🇺"
+  },
+  {
+    "id": "is",
+    "name": {
+      "en": "Iceland",
+      "fa": "ایسلند",
+      "ps": "آیسلینډ"
+    },
+    "iso2": "IS",
+    "iso3": "ISL",
+    "numeric": "352",
+    "callingCode": "+354",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "flag": "🇮🇸"
+  },
+  {
+    "id": "in",
+    "name": {
+      "en": "India",
+      "fa": "هند",
+      "ps": "هند"
+    },
+    "iso2": "IN",
+    "iso3": "IND",
+    "numeric": "356",
+    "callingCode": "+91",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "flag": "🇮🇳"
+  },
+  {
+    "id": "id",
+    "name": {
+      "en": "Indonesia",
+      "fa": "اندونزی",
+      "ps": "اندونیزیا"
+    },
+    "iso2": "ID",
+    "iso3": "IDN",
+    "numeric": "360",
+    "callingCode": "+62",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "flag": "🇮🇩"
+  },
+  {
+    "id": "ir",
+    "name": {
+      "en": "Iran",
+      "fa": "ایران",
+      "ps": "ايران"
+    },
+    "iso2": "IR",
+    "iso3": "IRN",
+    "numeric": "364",
+    "callingCode": "+98",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "flag": "🇮🇷"
+  },
+  {
+    "id": "iq",
+    "name": {
+      "en": "Iraq",
+      "fa": "عراق",
+      "ps": "عراق"
+    },
+    "iso2": "IQ",
+    "iso3": "IRQ",
+    "numeric": "368",
+    "callingCode": "+964",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "flag": "🇮🇶"
+  },
+  {
+    "id": "ie",
+    "name": {
+      "en": "Ireland",
+      "fa": "ایرلند",
+      "ps": "آيرلېنډ"
+    },
+    "iso2": "IE",
+    "iso3": "IRL",
+    "numeric": "372",
+    "callingCode": "+353",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "flag": "🇮🇪"
+  },
+  {
+    "id": "im",
+    "name": {
+      "en": "Isle of Man",
+      "fa": "جزیرهٔ من",
+      "ps": "د آئل آف مین"
+    },
+    "iso2": "IM",
+    "iso3": "IMN",
+    "numeric": "833",
+    "callingCode": "+44",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "flag": "🇮🇲"
+  },
+  {
+    "id": "il",
+    "name": {
+      "en": "Israel",
+      "fa": "اسرائیل",
+      "ps": "اسراييل"
+    },
+    "iso2": "IL",
+    "iso3": "ISR",
+    "numeric": "376",
+    "callingCode": "+972",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "flag": "🇮🇱"
+  },
+  {
+    "id": "it",
+    "name": {
+      "en": "Italy",
+      "fa": "ایتالیا",
+      "ps": "ایټالیه"
+    },
+    "iso2": "IT",
+    "iso3": "ITA",
+    "numeric": "380",
+    "callingCode": "+39",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "flag": "🇮🇹"
+  },
+  {
+    "id": "jm",
+    "name": {
+      "en": "Jamaica",
+      "fa": "جامائیکا",
+      "ps": "جمیکا"
+    },
+    "iso2": "JM",
+    "iso3": "JAM",
+    "numeric": "388",
+    "callingCode": "+1876",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "flag": "🇯🇲"
+  },
+  {
+    "id": "jp",
+    "name": {
+      "en": "Japan",
+      "fa": "ژاپن",
+      "ps": "جاپان"
+    },
+    "iso2": "JP",
+    "iso3": "JPN",
+    "numeric": "392",
+    "callingCode": "+81",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "flag": "🇯🇵"
+  },
+  {
+    "id": "je",
+    "name": {
+      "en": "Jersey",
+      "fa": "جرزی",
+      "ps": "جرسی"
+    },
+    "iso2": "JE",
+    "iso3": "JEY",
+    "numeric": "832",
+    "callingCode": "+44",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "flag": "🇯🇪"
+  },
+  {
+    "id": "jo",
+    "name": {
+      "en": "Jordan",
+      "fa": "اردن",
+      "ps": "اردن"
+    },
+    "iso2": "JO",
+    "iso3": "JOR",
+    "numeric": "400",
+    "callingCode": "+962",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "flag": "🇯🇴"
+  },
+  {
+    "id": "kz",
+    "name": {
+      "en": "Kazakhstan",
+      "fa": "قزاقستان",
+      "ps": "قزاقستان"
+    },
+    "iso2": "KZ",
+    "iso3": "KAZ",
+    "numeric": "398",
+    "callingCode": "+76",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "flag": "🇰🇿"
+  },
+  {
+    "id": "ke",
+    "name": {
+      "en": "Kenya",
+      "fa": "کنیا",
+      "ps": "کینیا"
+    },
+    "iso2": "KE",
+    "iso3": "KEN",
+    "numeric": "404",
+    "callingCode": "+254",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "flag": "🇰🇪"
+  },
+  {
+    "id": "ki",
+    "name": {
+      "en": "Kiribati",
+      "fa": "کیریباتی",
+      "ps": "کیري باتي"
+    },
+    "iso2": "KI",
+    "iso3": "KIR",
+    "numeric": "296",
+    "callingCode": "+686",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "flag": "🇰🇮"
+  },
+  {
+    "id": "kp",
+    "name": {
+      "en": "North Korea",
+      "fa": "کرهٔ شمالی",
+      "ps": "شمالی کوریا"
+    },
+    "iso2": "KP",
+    "iso3": "PRK",
+    "numeric": "408",
+    "callingCode": "+850",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "flag": "🇰🇵"
+  },
+  {
+    "id": "kr",
+    "name": {
+      "en": "South Korea",
+      "fa": "کرهٔ جنوبی",
+      "ps": "سویلي کوریا"
+    },
+    "iso2": "KR",
+    "iso3": "KOR",
+    "numeric": "410",
+    "callingCode": "+82",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "flag": "🇰🇷"
+  },
+  {
+    "id": "kw",
+    "name": {
+      "en": "Kuwait",
+      "fa": "کویت",
+      "ps": "کويت"
+    },
+    "iso2": "KW",
+    "iso3": "KWT",
+    "numeric": "414",
+    "callingCode": "+965",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "flag": "🇰🇼"
+  },
+  {
+    "id": "kg",
+    "name": {
+      "en": "Kyrgyzstan",
+      "fa": "قرقیزستان",
+      "ps": "قرغزستان"
+    },
+    "iso2": "KG",
+    "iso3": "KGZ",
+    "numeric": "417",
+    "callingCode": "+996",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "flag": "🇰🇬"
+  },
+  {
+    "id": "la",
+    "name": {
+      "en": "Laos",
+      "fa": "لائوس",
+      "ps": "لاوس"
+    },
+    "iso2": "LA",
+    "iso3": "LAO",
+    "numeric": "418",
+    "callingCode": "+856",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "flag": "🇱🇦"
+  },
+  {
+    "id": "lv",
+    "name": {
+      "en": "Latvia",
+      "fa": "لتونی",
+      "ps": "ليتهويا"
+    },
+    "iso2": "LV",
+    "iso3": "LVA",
+    "numeric": "428",
+    "callingCode": "+371",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "flag": "🇱🇻"
+  },
+  {
+    "id": "lb",
+    "name": {
+      "en": "Lebanon",
+      "fa": "لبنان",
+      "ps": "لبنان"
+    },
+    "iso2": "LB",
+    "iso3": "LBN",
+    "numeric": "422",
+    "callingCode": "+961",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "flag": "🇱🇧"
+  },
+  {
+    "id": "ls",
+    "name": {
+      "en": "Lesotho",
+      "fa": "لسوتو",
+      "ps": "لسوتو"
+    },
+    "iso2": "LS",
+    "iso3": "LSO",
+    "numeric": "426",
+    "callingCode": "+266",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "flag": "🇱🇸"
+  }
+]
