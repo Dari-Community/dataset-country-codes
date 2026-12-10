@@ -7,7 +7,7 @@ window.DATASET_CONFIG = {
   id: "country-codes",
   title: "کد کشورهای جهان",
   description: "یک API عمومی و رایگان برای دریافت نام کشورها به دری، انگلیسی و پشتو، همراه با کدهای استاندارد و شماره تماس بین‌المللی",
-  repository: "https://github.com/Dari-Community/country-codes",
+  repository: "https://github.com/Dari-Community/dataset-country-codes",
   publicBaseUrl: "https://dari-community.github.io",
   manifestUrl: "./api/manifest.json",
   dataUrl: "./api/country-codes",

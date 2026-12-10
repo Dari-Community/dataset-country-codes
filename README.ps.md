@@ -10,15 +10,17 @@
 
 ## معلوماتو ته لاسرسی
 
-- د لټون او معلوماتو د ترلاسه کولو پاڼه: <https://dari-community.github.io/country-codes/>
-- عام API (بشپړ JSON): <https://dari-community.github.io/country-codes/api/country-codes>
+- د لټون او معلوماتو د ترلاسه کولو پاڼه: <https://github.com/Dari-Community/dataset-country-codes/>
+- عام API (بشپړ JSON): <https://github.com/Dari-Community/dataset-country-codes/api/country-codes>
 
 ```bash
-curl -L "https://dari-community.github.io/country-codes/api/country-codes"
+curl -L "https://github.com/Dari-Community/dataset-country-codes/api/country-codes"
 ```
 
 ```js
-const response = await fetch("https://dari-community.github.io/country-codes/api/country-codes");
+const response = await fetch(
+  "https://github.com/Dari-Community/dataset-country-codes/api/country-codes",
+);
 const data = await response.json();
 console.log(data.countries);
 ```
@@ -29,27 +31,27 @@ console.log(data.countries);
 
 د API فایل یو JSON توکی دی چې د هېوادونو لیست یې د `countries` په کلیدي کې ځای لري.
 
-| کلیدي | تشریح |
-| --- | --- |
-| `version` | د ډیټاسېټ نسخه |
-| `updatedAt` | د وروستي تازه کېدو نېټه |
+| کلیدي        | تشریح                     |
+| ------------ | ------------------------- |
+| `version`    | د ډیټاسېټ نسخه            |
+| `updatedAt`  | د وروستي تازه کېدو نېټه   |
 | `sourceNote` | د معلوماتو د سرچینو یادښت |
-| `count` | د ريکارډونو شمېر (۲۴۹) |
-| `countries` | د هېوادونو او سیمو لیست |
+| `count`      | د ريکارډونو شمېر (۲۴۹)    |
+| `countries`  | د هېوادونو او سیمو لیست   |
 
 په `countries` کې هر ريکارډ:
 
-| ډګر | تشریح |
-| --- | --- |
-| `id` | پېژندنه؛ د ISO دوه توری کوډ په وړو توریو |
-| `name.en` / `name.fa` / `name.ps` | نوم په انګلیسي، دري او پښتو |
-| `iso2` | د ISO 3166-1 دوه توری کوډ |
-| `iso3` | د ISO 3166-1 درې توری کوډ |
-| `numeric` | د ISO 3166-1 عددي کوډ (درې رقمه، د متن په بڼه) |
-| `callingCode` | نړیوال اړیکې کوډ؛ که نه وي `null` |
-| `region` | وچه یا لویه سیمه؛ که نه وي `null` |
-| `subregion` | فرعي سیمه؛ که نه وي `null` |
-| `flag` | د بیرغ ایموجي |
+| ډګر                               | تشریح                                          |
+| --------------------------------- | ---------------------------------------------- |
+| `id`                              | پېژندنه؛ د ISO دوه توری کوډ په وړو توریو       |
+| `name.en` / `name.fa` / `name.ps` | نوم په انګلیسي، دري او پښتو                    |
+| `iso2`                            | د ISO 3166-1 دوه توری کوډ                      |
+| `iso3`                            | د ISO 3166-1 درې توری کوډ                      |
+| `numeric`                         | د ISO 3166-1 عددي کوډ (درې رقمه، د متن په بڼه) |
+| `callingCode`                     | نړیوال اړیکې کوډ؛ که نه وي `null`              |
+| `region`                          | وچه یا لویه سیمه؛ که نه وي `null`              |
+| `subregion`                       | فرعي سیمه؛ که نه وي `null`                     |
+| `flag`                            | د بیرغ ایموجي                                  |
 
 بېلګه:
 

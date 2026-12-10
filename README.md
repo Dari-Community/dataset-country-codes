@@ -10,15 +10,17 @@
 
 ## دسترسی به داده‌ها
 
-- صفحهٔ جستجو و دریافت اطلاعات: <https://dari-community.github.io/country-codes/>
-- API عمومی (JSON کامل): <https://dari-community.github.io/country-codes/api/country-codes>
+- صفحهٔ جستجو و دریافت اطلاعات: <https://github.com/Dari-Community/dataset-country-codes/>
+- API عمومی (JSON کامل): <https://github.com/Dari-Community/dataset-country-codes/api/country-codes>
 
 ```bash
-curl -L "https://dari-community.github.io/country-codes/api/country-codes"
+curl -L "https://github.com/Dari-Community/dataset-country-codes/api/country-codes"
 ```
 
 ```js
-const response = await fetch("https://dari-community.github.io/country-codes/api/country-codes");
+const response = await fetch(
+  "https://github.com/Dari-Community/dataset-country-codes/api/country-codes",
+);
 const data = await response.json();
 console.log(data.countries);
 ```
@@ -29,27 +31,27 @@ console.log(data.countries);
 
 فایل API یک شیء JSON است که فهرست کشورها در کلید `countries` قرار دارد.
 
-| کلید | توضیح |
-| --- | --- |
-| `version` | نسخهٔ دیتاست |
-| `updatedAt` | تاریخ آخرین به‌روزرسانی |
+| کلید         | توضیح                      |
+| ------------ | -------------------------- |
+| `version`    | نسخهٔ دیتاست               |
+| `updatedAt`  | تاریخ آخرین به‌روزرسانی    |
 | `sourceNote` | یادداشت دربارهٔ منابع داده |
-| `count` | شمار رکوردها (۲۴۹) |
-| `countries` | فهرست کشورها و قلمروها |
+| `count`      | شمار رکوردها (۲۴۹)         |
+| `countries`  | فهرست کشورها و قلمروها     |
 
 هر رکورد در `countries`:
 
-| فیلد | توضیح |
-| --- | --- |
-| `id` | شناسه؛ همان کد ISO دوحرفی با حروف کوچک |
-| `name.en` / `name.fa` / `name.ps` | نام به انگلیسی، دری و پشتو |
-| `iso2` | کد ISO 3166-1 دوحرفی |
-| `iso3` | کد ISO 3166-1 سه‌حرفی |
-| `numeric` | کد ISO 3166-1 عددی (سه رقم، به‌صورت رشته) |
-| `callingCode` | کد تماس بین‌المللی؛ در صورت نبود `null` |
-| `region` | قاره یا منطقهٔ بزرگ؛ در صورت نبود `null` |
-| `subregion` | زیرمنطقه؛ در صورت نبود `null` |
-| `flag` | ایموجی پرچم |
+| فیلد                              | توضیح                                     |
+| --------------------------------- | ----------------------------------------- |
+| `id`                              | شناسه؛ همان کد ISO دوحرفی با حروف کوچک    |
+| `name.en` / `name.fa` / `name.ps` | نام به انگلیسی، دری و پشتو                |
+| `iso2`                            | کد ISO 3166-1 دوحرفی                      |
+| `iso3`                            | کد ISO 3166-1 سه‌حرفی                     |
+| `numeric`                         | کد ISO 3166-1 عددی (سه رقم، به‌صورت رشته) |
+| `callingCode`                     | کد تماس بین‌المللی؛ در صورت نبود `null`   |
+| `region`                          | قاره یا منطقهٔ بزرگ؛ در صورت نبود `null`  |
+| `subregion`                       | زیرمنطقه؛ در صورت نبود `null`             |
+| `flag`                            | ایموجی پرچم                               |
 
 نمونه:
 
